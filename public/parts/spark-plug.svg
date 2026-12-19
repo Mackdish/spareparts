@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400"><defs>
+<linearGradient id="m" x1="0" x2="1"><stop offset="0" stop-color="#8d9096"/><stop offset=".45" stop-color="#e9ebee"/><stop offset="1" stop-color="#7b7e84"/></linearGradient>
+<linearGradient id="mv" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9ebee"/><stop offset="1" stop-color="#8d9096"/></linearGradient>
+<linearGradient id="r" x1="0" x2="1"><stop offset="0" stop-color="#8e0b20"/><stop offset=".45" stop-color="#e2233f"/><stop offset="1" stop-color="#7d0a1c"/></linearGradient>
+<linearGradient id="d" x1="0" x2="1"><stop offset="0" stop-color="#1b1b1d"/><stop offset=".5" stop-color="#4a4b50"/><stop offset="1" stop-color="#151517"/></linearGradient>
+<radialGradient id="sh"><stop offset="0" stop-color="#000" stop-opacity=".22"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+</defs><ellipse cx="200" cy="350" rx="130" ry="18" fill="url(#sh)"/><g transform="rotate(-30 200 210)"><rect x="186" y="40" width="28" height="22" rx="4" fill="url(#m)"/>
+<path d="M176 62h48l-6 120h-36z" fill="#f6f6f4"/><path d="M176 62h48l-6 120h-36z" fill="url(#mv)" opacity=".25"/>
+<g fill="#d8d8d4"><rect x="178" y="75" width="44" height="5" rx="2"/><rect x="178" y="89" width="44" height="5" rx="2"/><rect x="178" y="103" width="44" height="5" rx="2"/><rect x="178" y="117" width="44" height="5" rx="2"/><rect x="178" y="131" width="44" height="5" rx="2"/></g>
+<path d="M168 182h64l-6 40h-52z" fill="url(#m)"/><rect x="178" y="222" width="44" height="80" fill="url(#m)"/>
+<g stroke="#6c6f74" stroke-width="3"><line x1="178" y1="228" x2="222" y2="234"/><line x1="178" y1="237" x2="222" y2="243"/><line x1="178" y1="246" x2="222" y2="252"/><line x1="178" y1="255" x2="222" y2="261"/><line x1="178" y1="264" x2="222" y2="270"/><line x1="178" y1="273" x2="222" y2="279"/><line x1="178" y1="282" x2="222" y2="288"/><line x1="178" y1="291" x2="222" y2="297"/></g>
+<path d="M196 302h8v22h22v8h-30z" fill="#6c6f74"/><rect x="176" y="192" width="48" height="6" fill="#C8102E"/></g></svg>

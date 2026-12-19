@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400"><defs>
+<linearGradient id="m" x1="0" x2="1"><stop offset="0" stop-color="#8d9096"/><stop offset=".45" stop-color="#e9ebee"/><stop offset="1" stop-color="#7b7e84"/></linearGradient>
+<linearGradient id="mv" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9ebee"/><stop offset="1" stop-color="#8d9096"/></linearGradient>
+<linearGradient id="r" x1="0" x2="1"><stop offset="0" stop-color="#8e0b20"/><stop offset=".45" stop-color="#e2233f"/><stop offset="1" stop-color="#7d0a1c"/></linearGradient>
+<linearGradient id="d" x1="0" x2="1"><stop offset="0" stop-color="#1b1b1d"/><stop offset=".5" stop-color="#4a4b50"/><stop offset="1" stop-color="#151517"/></linearGradient>
+<radialGradient id="sh"><stop offset="0" stop-color="#000" stop-opacity=".22"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+</defs><ellipse cx="200" cy="350" rx="130" ry="18" fill="url(#sh)"/><path d="M90 230 A115 115 0 0 1 310 230 L282 230 A88 88 0 0 0 118 230Z" fill="url(#m)"/><path d="M98 220 A104 104 0 0 1 302 220 L290 220 A92 92 0 0 0 110 220Z" fill="#2c2c2f"/>
+<path d="M90 260 A115 115 0 0 0 310 260 L282 260 A88 88 0 0 1 118 260Z" fill="url(#m)"/><path d="M98 270 A104 104 0 0 0 302 270 L290 270 A92 92 0 0 1 110 270Z" fill="#2c2c2f"/>
+<path d="M150 245h100" stroke="#C8102E" stroke-width="6" stroke-dasharray="6 6"/></svg>

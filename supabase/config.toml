@@ -1,0 +1,11 @@
+# Minimal Supabase CLI config. Run `supabase link --project-ref <ref>` then `supabase db push`.
+project_id = "clean-spares"
+
+[functions.mpesa-stk-push]
+verify_jwt = false
+
+[functions.mpesa-callback]
+verify_jwt = false
+
+[functions.notify-admin]
+verify_jwt = true

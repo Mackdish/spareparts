@@ -1,0 +1,91 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --bg: #ffffff;
+  --surface: #f6f6f5;
+  --elevated: #ffffff;
+  --well: #f2f2f1;
+  --fg: #141414;
+  --muted: #5d6066;
+  --line: #e7e7e5;
+  --ring: rgba(200, 16, 46, 0.35);
+  color-scheme: light;
+}
+.dark {
+  --bg: #0f0f10;
+  --surface: #161617;
+  --elevated: #1c1c1e;
+  --well: #e9e9e7; /* product images stay on light grey, like studio photography */
+  --fg: #f4f4f3;
+  --muted: #a3a6ab;
+  --line: #2a2a2d;
+  --ring: rgba(255, 90, 110, 0.45);
+  color-scheme: dark;
+}
+
+@theme inline {
+  --font-sans: "Inter Variable", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-display: "Archivo Variable", "Inter Variable", ui-sans-serif, system-ui, sans-serif;
+  --color-brand: #c8102e;
+  --color-brand-600: #a90d26;
+  --color-brand-50: #fdecef;
+  --color-graphite: #141414;
+  --color-sun: #ffd84a;
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-elevated: var(--elevated);
+  --color-well: var(--well);
+  --color-fg: var(--fg);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --radius-card: 12px;
+  --animate-fade-up: fade-up 0.5s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  --animate-fade-in: fade-in 0.3s ease both;
+  --animate-slide-in: slide-in 0.28s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+
+@keyframes fade-up { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+@keyframes fade-in { from { opacity: 0; } to { opacity: 1; } }
+@keyframes slide-in { from { transform: translateX(100%); } to { transform: none; } }
+
+@layer base {
+  html { -webkit-tap-highlight-color: transparent; scroll-behavior: smooth; }
+  body { @apply bg-bg text-fg font-sans antialiased; text-rendering: optimizeLegibility; }
+  h1, h2, h3, h4 { @apply font-display tracking-tight; }
+  :focus-visible { outline: 2px solid var(--color-brand); outline-offset: 2px; }
+  ::selection { background: var(--color-brand); color: white; }
+  input, select, textarea { font-size: 16px; } /* no zoom on Android/iOS focus */
+}
+
+@utility container-x { @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8; }
+@utility btn { @apply inline-flex items-center justify-center gap-2 rounded-[12px] px-5 h-12 font-semibold text-[15px] transition active:scale-[.98] disabled:opacity-50 disabled:pointer-events-none whitespace-nowrap cursor-pointer; }
+@utility btn-primary { @apply btn bg-brand text-white hover:bg-brand-600 shadow-[0_6px_20px_-8px_rgba(200,16,46,.6)]; }
+@utility btn-dark { @apply btn bg-graphite text-white hover:bg-black dark:bg-white dark:text-graphite dark:hover:bg-neutral-200; }
+@utility btn-outline { @apply btn border border-line bg-elevated hover:border-fg/40; }
+@utility btn-whatsapp { @apply btn bg-[#25D366] text-[#0b3d1f] hover:bg-[#1ebe5b]; }
+@utility btn-sm { @apply h-10 px-4 text-sm; }
+@utility card { @apply rounded-[12px] border border-line bg-elevated; }
+@utility field {
+  @apply w-full h-12 rounded-[12px] border border-line bg-elevated px-4 text-fg placeholder:text-muted/70 outline-none transition focus:border-brand focus:ring-4 focus:ring-[var(--ring)];
+  &:is(textarea) { height: auto; padding-top: 0.75rem; padding-bottom: 0.75rem; }
+}
+@utility label { @apply mb-1.5 block text-sm font-medium; }
+@utility chip { @apply inline-flex items-center gap-1 rounded-full px-2.5 py-1 text-xs font-semibold; }
+@utility eyebrow { @apply text-xs font-bold uppercase tracking-[.14em] text-brand; }
+@utility scrollbar-none { scrollbar-width: none; &::-webkit-scrollbar { display: none; } }
+
+.prose-cs h2 { @apply mt-10 mb-3 text-xl font-bold; }
+.prose-cs h3 { @apply mt-6 mb-2 font-bold; }
+.prose-cs p, .prose-cs li { @apply text-muted leading-relaxed; }
+.prose-cs ul { @apply list-disc pl-5 space-y-1.5; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+}
+
+@media print {
+  .no-print { display: none !important; }
+  body { background: white; color: black; }
+}

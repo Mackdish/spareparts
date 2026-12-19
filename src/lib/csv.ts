@@ -1,0 +1,1 @@
+export const CSV_COLUMNS = ["part_number", "name", "slug", "brand", "category", "grade", "price", "trade_price", "compare_at_price", "stock_qty", "low_stock_threshold", "warranty_months", "oem_numbers", "fitment", "universal", "images", "description", "specs", "is_active"];

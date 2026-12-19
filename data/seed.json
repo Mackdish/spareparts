@@ -1,0 +1,2014 @@
+{
+ "categories": [
+  {
+   "id": "d6942989-6ba7-5b31-aa83-a05c7fca0b4f",
+   "slug": "filters-oils",
+   "name": "Filters & Oils",
+   "description": "Oil, air, cabin and fuel filters, engine oils and transmission fluids.",
+   "image": "/parts/oil-filter.svg",
+   "sort_order": 0
+  },
+  {
+   "id": "6ba1aaa2-ac20-56a0-bc95-183ce1b19a0b",
+   "slug": "brakes",
+   "name": "Brakes",
+   "description": "Pads, discs, shoes and brake fluid for confident stopping.",
+   "image": "/parts/brake-disc.svg",
+   "sort_order": 1
+  },
+  {
+   "id": "81750c6c-0961-5f4f-a3f6-ed82f2f6575a",
+   "slug": "suspension-steering",
+   "name": "Suspension & Steering",
+   "description": "Shocks, links, tie rod ends and ball joints for rough Kenyan roads.",
+   "image": "/parts/shock.svg",
+   "sort_order": 2
+  },
+  {
+   "id": "95c421c3-f9a5-5ec9-894d-385d6ad843e8",
+   "slug": "engine-parts",
+   "name": "Engine Parts",
+   "description": "Spark plugs, mounts, belts, clutch kits and pumps.",
+   "image": "/parts/spark-plug.svg",
+   "sort_order": 3
+  },
+  {
+   "id": "d2961428-e96a-5da0-8d35-7be2b1d58549",
+   "slug": "electrical-batteries",
+   "name": "Electrical & Batteries",
+   "description": "Batteries, bulbs and electrical components.",
+   "image": "/parts/battery.svg",
+   "sort_order": 4
+  },
+  {
+   "id": "af12476d-96e4-5b5c-a08c-8eee44e9e2c3",
+   "slug": "cooling",
+   "name": "Cooling",
+   "description": "Radiators, coolant and thermostats to beat the heat.",
+   "image": "/parts/radiator.svg",
+   "sort_order": 5
+  },
+  {
+   "id": "a0d81b52-6d88-5323-956e-b1ed7126982a",
+   "slug": "body-lighting",
+   "name": "Body & Lighting",
+   "description": "Headlamps, wipers and body parts.",
+   "image": "/parts/headlamp.svg",
+   "sort_order": 6
+  },
+  {
+   "id": "84005396-3f2c-5c2d-bd71-994cb74f4378",
+   "slug": "tyres-wheels",
+   "name": "Tyres & Wheels",
+   "description": "Quality tyres from trusted brands.",
+   "image": "/parts/tyre.svg",
+   "sort_order": 7
+  },
+  {
+   "id": "e079c345-9c4d-543e-9115-8cde602e77d7",
+   "slug": "accessories",
+   "name": "Accessories",
+   "description": "Practical add-ons for everyday driving.",
+   "image": "/parts/phone-holder.svg",
+   "sort_order": 8
+  }
+ ],
+ "brands": [
+  {
+   "id": "822c26fd-458c-5e9f-aa42-3d9bd71568c7",
+   "slug": "toyota-genuine",
+   "name": "Toyota Genuine"
+  },
+  {
+   "id": "6fbc9ec5-2cd6-58f9-8851-305dd21ca497",
+   "slug": "nissan-genuine",
+   "name": "Nissan Genuine"
+  },
+  {
+   "id": "ed2900c0-8483-5952-9f5d-792389d21101",
+   "slug": "mazda-genuine",
+   "name": "Mazda Genuine"
+  },
+  {
+   "id": "9fe74836-0836-5fcd-ab60-2bbd0be48646",
+   "slug": "subaru-genuine",
+   "name": "Subaru Genuine"
+  },
+  {
+   "id": "22e16a3d-ee3c-571f-8c3e-e991fc912503",
+   "slug": "isuzu-genuine",
+   "name": "Isuzu Genuine"
+  },
+  {
+   "id": "95fe2ffe-4f93-5a97-b2d3-c994ffdf187e",
+   "slug": "denso",
+   "name": "Denso"
+  },
+  {
+   "id": "7b570024-2243-53d4-b628-e535b2168aff",
+   "slug": "ngk",
+   "name": "NGK"
+  },
+  {
+   "id": "abea0a87-1049-53ab-98c1-c1e1b7e4813b",
+   "slug": "advics",
+   "name": "Advics"
+  },
+  {
+   "id": "b5ba1f9c-656b-5dc6-83f3-60aaf75829a0",
+   "slug": "aisin",
+   "name": "Aisin"
+  },
+  {
+   "id": "b22d0eb0-c548-54a5-9998-b8d2d03bd666",
+   "slug": "kyb",
+   "name": "KYB"
+  },
+  {
+   "id": "c04953f0-8859-519e-9486-12d37e79e5ee",
+   "slug": "555",
+   "name": "555"
+  },
+  {
+   "id": "f0589cf9-2971-5762-931c-ec68ed6b78e6",
+   "slug": "sakura",
+   "name": "Sakura"
+  },
+  {
+   "id": "a8d2cd72-4ac8-502a-9f5e-17242e0f3c37",
+   "slug": "bosch",
+   "name": "Bosch"
+  },
+  {
+   "id": "7e237013-c430-5d66-afbf-c9d7afd2f6a2",
+   "slug": "exedy",
+   "name": "Exedy"
+  },
+  {
+   "id": "da37eee6-a9ca-5875-b04b-2931e8f1582c",
+   "slug": "bando",
+   "name": "Bando"
+  },
+  {
+   "id": "fd39e13b-2fe9-56c7-af1b-88c8b9a783c8",
+   "slug": "koyo",
+   "name": "Koyo"
+  },
+  {
+   "id": "aa6687ad-ab56-5d6d-b14f-540d144aaab6",
+   "slug": "koito",
+   "name": "Koito"
+  },
+  {
+   "id": "bd7eb826-90ac-55d3-937f-e68c9c85a497",
+   "slug": "chloride-exide",
+   "name": "Chloride Exide"
+  },
+  {
+   "id": "f6d515c5-387a-5450-89ef-acec8aca1924",
+   "slug": "gs-yuasa",
+   "name": "GS Yuasa"
+  },
+  {
+   "id": "4bad8fcd-3ab1-5da0-851e-8d581c2a7be3",
+   "slug": "philips",
+   "name": "Philips"
+  },
+  {
+   "id": "af19da82-97fd-544a-b3e8-1606b95a87b2",
+   "slug": "bridgestone",
+   "name": "Bridgestone"
+  },
+  {
+   "id": "7160526c-c975-539c-91af-d7b54f5dfd39",
+   "slug": "dunlop",
+   "name": "Dunlop"
+  },
+  {
+   "id": "03e16175-1c5a-5be7-96a9-b6767f891722",
+   "slug": "sailun",
+   "name": "Sailun"
+  },
+  {
+   "id": "5127e436-009f-52bf-b928-bb4ec4f746c2",
+   "slug": "fbk",
+   "name": "FBK"
+  },
+  {
+   "id": "2c8e9490-fec0-5299-808e-7f53268f3ffe",
+   "slug": "nisshinbo",
+   "name": "Nisshinbo"
+  },
+  {
+   "id": "56e9756a-b8b1-5b82-b5d2-05fdb32cc511",
+   "slug": "generic",
+   "name": "Generic"
+  }
+ ],
+ "vehicles": [
+  {
+   "id": "696adb1c-a9e5-50e3-9ce7-569e9e9b985e",
+   "key": "probox-ncp51",
+   "make": "Toyota",
+   "model": "Probox",
+   "year_from": 2002,
+   "year_to": 2014,
+   "engine": "1NZ-FE 1.5L",
+   "chassis_code": "NCP51"
+  },
+  {
+   "id": "1eb3c45c-4490-5b32-b1dd-cfcc1243d427",
+   "key": "probox-ncp160",
+   "make": "Toyota",
+   "model": "Probox",
+   "year_from": 2014,
+   "year_to": 2024,
+   "engine": "1NZ-FE 1.5L",
+   "chassis_code": "NCP160"
+  },
+  {
+   "id": "50ef0766-3359-54f7-8548-274aa38ddf84",
+   "key": "fielder-nze141",
+   "make": "Toyota",
+   "model": "Fielder",
+   "year_from": 2006,
+   "year_to": 2012,
+   "engine": "1NZ-FE 1.5L",
+   "chassis_code": "NZE141"
+  },
+  {
+   "id": "9936ec9c-21a3-576e-bed4-79596e25f0ec",
+   "key": "fielder-nze161",
+   "make": "Toyota",
+   "model": "Fielder",
+   "year_from": 2012,
+   "year_to": 2024,
+   "engine": "1NZ-FE 1.5L",
+   "chassis_code": "NZE161"
+  },
+  {
+   "id": "769bdc28-a00c-5063-8b62-deccfea76d43",
+   "key": "vitz-ksp90",
+   "make": "Toyota",
+   "model": "Vitz",
+   "year_from": 2005,
+   "year_to": 2010,
+   "engine": "1KR-FE 1.0L",
+   "chassis_code": "KSP90"
+  },
+  {
+   "id": "cb5f6768-16ca-5e55-b192-d9494fddb8fa",
+   "key": "vitz-ncp91",
+   "make": "Toyota",
+   "model": "Vitz",
+   "year_from": 2005,
+   "year_to": 2010,
+   "engine": "1NZ-FE 1.5L",
+   "chassis_code": "NCP91"
+  },
+  {
+   "id": "e5a324b5-a25f-5cf5-a754-d007f32f8d56",
+   "key": "vitz-ksp130",
+   "make": "Toyota",
+   "model": "Vitz",
+   "year_from": 2010,
+   "year_to": 2019,
+   "engine": "1KR-FE 1.0L",
+   "chassis_code": "KSP130"
+  },
+  {
+   "id": "a00d2acd-5597-5b2f-95b1-42a164ece59e",
+   "key": "vitz-nsp130",
+   "make": "Toyota",
+   "model": "Vitz",
+   "year_from": 2010,
+   "year_to": 2019,
+   "engine": "1NR-FE 1.3L",
+   "chassis_code": "NSP130"
+  },
+  {
+   "id": "30432a5f-59dc-5e10-958a-d0a3c3a0d552",
+   "key": "premio-nzt240",
+   "make": "Toyota",
+   "model": "Premio",
+   "year_from": 2001,
+   "year_to": 2007,
+   "engine": "1NZ-FE 1.5L",
+   "chassis_code": "NZT240"
+  },
+  {
+   "id": "43570a30-9451-548a-a371-56d4701accb9",
+   "key": "premio-nzt260",
+   "make": "Toyota",
+   "model": "Premio",
+   "year_from": 2007,
+   "year_to": 2021,
+   "engine": "1NZ-FE 1.5L",
+   "chassis_code": "NZT260"
+  },
+  {
+   "id": "832041f3-4d07-534b-9d38-183f77c61b30",
+   "key": "premio-zrt260",
+   "make": "Toyota",
+   "model": "Premio",
+   "year_from": 2007,
+   "year_to": 2021,
+   "engine": "2ZR-FE 1.8L",
+   "chassis_code": "ZRT260"
+  },
+  {
+   "id": "645820b5-81bf-5ba6-b62e-755f3ffdf133",
+   "key": "note-e11",
+   "make": "Nissan",
+   "model": "Note",
+   "year_from": 2005,
+   "year_to": 2012,
+   "engine": "HR15DE 1.5L",
+   "chassis_code": "E11"
+  },
+  {
+   "id": "2227e89b-94bd-5cc6-a009-0ffebaaee061",
+   "key": "note-e12",
+   "make": "Nissan",
+   "model": "Note",
+   "year_from": 2012,
+   "year_to": 2020,
+   "engine": "HR12DE 1.2L",
+   "chassis_code": "E12"
+  },
+  {
+   "id": "0bda87a0-a85a-5049-bd85-5eac7fe68823",
+   "key": "xtrail-t31",
+   "make": "Nissan",
+   "model": "X-Trail",
+   "year_from": 2007,
+   "year_to": 2013,
+   "engine": "MR20DE 2.0L",
+   "chassis_code": "T31"
+  },
+  {
+   "id": "e92337db-fb5e-5e16-9d02-dfc23da1873b",
+   "key": "xtrail-t32",
+   "make": "Nissan",
+   "model": "X-Trail",
+   "year_from": 2013,
+   "year_to": 2022,
+   "engine": "MR20DD 2.0L",
+   "chassis_code": "T32"
+  },
+  {
+   "id": "ab967db8-3f18-5025-ae12-3ad549082715",
+   "key": "demio-de",
+   "make": "Mazda",
+   "model": "Demio",
+   "year_from": 2007,
+   "year_to": 2014,
+   "engine": "ZY-VE 1.5L",
+   "chassis_code": "DE5FS"
+  },
+  {
+   "id": "701892dc-5e12-5a4d-9eb1-20fd8dea3675",
+   "key": "demio-dj",
+   "make": "Mazda",
+   "model": "Demio",
+   "year_from": 2014,
+   "year_to": 2023,
+   "engine": "P5-VPS 1.5L",
+   "chassis_code": "DJ5FS"
+  },
+  {
+   "id": "deabbb22-a6ed-5d3a-bf4f-72921b8578eb",
+   "key": "forester-sh",
+   "make": "Subaru",
+   "model": "Forester",
+   "year_from": 2008,
+   "year_to": 2012,
+   "engine": "EJ20 2.0L",
+   "chassis_code": "SH5"
+  },
+  {
+   "id": "3754d6ec-6c3f-5045-aba5-d8d840ffd586",
+   "key": "forester-sj",
+   "make": "Subaru",
+   "model": "Forester",
+   "year_from": 2012,
+   "year_to": 2018,
+   "engine": "FB20 2.0L",
+   "chassis_code": "SJ5"
+  },
+  {
+   "id": "ea73606c-6b6f-5271-ac21-75f1fc07108b",
+   "key": "fit-gd",
+   "make": "Honda",
+   "model": "Fit",
+   "year_from": 2001,
+   "year_to": 2008,
+   "engine": "L13A 1.3L",
+   "chassis_code": "GD1"
+  },
+  {
+   "id": "5a561997-17c6-5291-8504-5691f40d6b8a",
+   "key": "fit-ge",
+   "make": "Honda",
+   "model": "Fit",
+   "year_from": 2007,
+   "year_to": 2013,
+   "engine": "L13A 1.3L",
+   "chassis_code": "GE6"
+  },
+  {
+   "id": "4a0a29c1-cef3-5e14-bffa-e1d3673a327e",
+   "key": "outlander-cw",
+   "make": "Mitsubishi",
+   "model": "Outlander",
+   "year_from": 2006,
+   "year_to": 2012,
+   "engine": "4B12 2.4L",
+   "chassis_code": "CW5W"
+  },
+  {
+   "id": "af3a43a0-0c9f-5bb0-b335-ca7fdfa070ce",
+   "key": "outlander-gf",
+   "make": "Mitsubishi",
+   "model": "Outlander",
+   "year_from": 2012,
+   "year_to": 2021,
+   "engine": "4B11 2.0L",
+   "chassis_code": "GF7W"
+  },
+  {
+   "id": "c009358d-3c92-5fa8-b554-62831a5c8513",
+   "key": "dmax-tfr",
+   "make": "Isuzu",
+   "model": "D-Max",
+   "year_from": 2012,
+   "year_to": 2020,
+   "engine": "4JJ1 3.0L Diesel",
+   "chassis_code": "TFR86"
+  },
+  {
+   "id": "7502bb4b-eded-5f9e-a28e-0e20f385caab",
+   "key": "nqr-4hk1",
+   "make": "Isuzu",
+   "model": "NQR",
+   "year_from": 2006,
+   "year_to": 2024,
+   "engine": "4HK1 5.2L Diesel",
+   "chassis_code": "NQR71"
+  }
+ ],
+ "products": [
+  {
+   "id": "dbc4c0e4-885e-56a3-865f-66b27bc64369",
+   "slug": "oil-filter-toyota-1nz-2nz-1kr-1nr",
+   "name": "Oil Filter – Toyota 1NZ/2NZ/1KR/1NR",
+   "part_number": "90915-YZZE1",
+   "oem_numbers": [
+    "90915-YZZE1",
+    "90915-10003"
+   ],
+   "brand_id": "822c26fd-458c-5e9f-aa42-3d9bd71568c7",
+   "category_id": "d6942989-6ba7-5b31-aa83-a05c7fca0b4f",
+   "grade": "genuine",
+   "price": 950,
+   "trade_price": 780,
+   "compare_at_price": null,
+   "stock_qty": 120,
+   "low_stock_threshold": 5,
+   "images": [
+    "/parts/oil-filter.svg"
+   ],
+   "universal": false,
+   "warranty_months": 3,
+   "popularity": 98,
+   "description": "Oil Filter – Toyota 1NZ/2NZ/1KR/1NR (90915-YZZE1). Genuine manufacturer part in original packaging, sourced from authorised distributors. Checked against your vehicle before dispatch – contact us with your chassis number if unsure.",
+   "specs": {
+    "Type": "Spin-on",
+    "Thread": "M20 x 1.5",
+    "Height": "65 mm",
+    "Outer diameter": "66 mm"
+   },
+   "fitment": [
+    "696adb1c-a9e5-50e3-9ce7-569e9e9b985e",
+    "1eb3c45c-4490-5b32-b1dd-cfcc1243d427",
+    "50ef0766-3359-54f7-8548-274aa38ddf84",
+    "9936ec9c-21a3-576e-bed4-79596e25f0ec",
+    "cb5f6768-16ca-5e55-b192-d9494fddb8fa",
+    "30432a5f-59dc-5e10-958a-d0a3c3a0d552",
+    "43570a30-9451-548a-a371-56d4701accb9",
+    "769bdc28-a00c-5063-8b62-deccfea76d43",
+    "e5a324b5-a25f-5cf5-a754-d007f32f8d56",
+    "a00d2acd-5597-5b2f-95b1-42a164ece59e"
+   ],
+   "frequently_bought": [
+    "afd7a2a1-ff53-545d-9d36-f0acf01f594b",
+    "37fbc99b-7e6f-56c9-8933-e85335249c1a"
+   ],
+   "is_active": true,
+   "created_at": "2026-06-01T09:00:00Z"
+  },
+  {
+   "id": "8398e36f-e4af-5977-b04a-027fa70d75a4",
+   "slug": "sakura-oil-filter-c-1139",
+   "name": "Sakura Oil Filter C-1139",
+   "part_number": "C-1139",
+   "oem_numbers": [
+    "90915-YZZE1",
+    "90915-10003"
+   ],
+   "brand_id": "f0589cf9-2971-5762-931c-ec68ed6b78e6",
+   "category_id": "d6942989-6ba7-5b31-aa83-a05c7fca0b4f",
+   "grade": "oem",
+   "price": 550,
+   "trade_price": 430,
+   "compare_at_price": null,
+   "stock_qty": 240,
+   "low_stock_threshold": 5,
+   "images": [
+    "/parts/oil-filter.svg"
+   ],
+   "universal": false,
+   "warranty_months": 3,
+   "popularity": 91,
+   "description": "Sakura Oil Filter C-1139 (C-1139). OEM-equivalent quality from a recognised original-equipment supplier – the same standard as the factory part at a better price. Checked against your vehicle before dispatch – contact us with your chassis number if unsure.",
+   "specs": {
+    "Type": "Spin-on",
+    "Thread": "M20 x 1.5",
+    "Height": "65 mm",
+    "Cross reference": "90915-YZZE1"
+   },
+   "fitment": [
+    "696adb1c-a9e5-50e3-9ce7-569e9e9b985e",
+    "1eb3c45c-4490-5b32-b1dd-cfcc1243d427",
+    "50ef0766-3359-54f7-8548-274aa38ddf84",
+    "9936ec9c-21a3-576e-bed4-79596e25f0ec",
+    "cb5f6768-16ca-5e55-b192-d9494fddb8fa",
+    "30432a5f-59dc-5e10-958a-d0a3c3a0d552",
+    "43570a30-9451-548a-a371-56d4701accb9",
+    "769bdc28-a00c-5063-8b62-deccfea76d43",
+    "e5a324b5-a25f-5cf5-a754-d007f32f8d56",
+    "a00d2acd-5597-5b2f-95b1-42a164ece59e"
+   ],
+   "frequently_bought": [
+    "afd7a2a1-ff53-545d-9d36-f0acf01f594b",
+    "c8d11141-135e-51b0-ba0c-6275f337c800"
+   ],
+   "is_active": true,
+   "created_at": "2026-06-21T09:00:00Z"
+  },
+  {
+   "id": "37fbc99b-7e6f-56c9-8933-e85335249c1a",
+   "slug": "air-filter-fielder-premio-1nz",
+   "name": "Air Filter – Fielder / Premio 1NZ",
+   "part_number": "17801-21050",
+   "oem_numbers": [
+    "17801-21050",
+    "17801-21060"
+   ],
+   "brand_id": "822c26fd-458c-5e9f-aa42-3d9bd71568c7",
+   "category_id": "d6942989-6ba7-5b31-aa83-a05c7fca0b4f",
+   "grade": "genuine",
+   "price": 1650,
+   "trade_price": 1350,
+   "compare_at_price": null,
+   "stock_qty": 45,
+   "low_stock_threshold": 5,
+   "images": [
+    "/parts/air-filter.svg"
+   ],
+   "universal": false,
+   "warranty_months": 3,
+   "popularity": 77,
+   "description": "Air Filter – Fielder / Premio 1NZ (17801-21050). Genuine manufacturer part in original packaging, sourced from authorised distributors. Checked against your vehicle before dispatch – contact us with your chassis number if unsure.",
+   "specs": {
+    "Type": "Panel",
+    "Length": "245 mm",
+    "Width": "190 mm",
+    "Height": "52 mm"
+   },
+   "fitment": [
+    "50ef0766-3359-54f7-8548-274aa38ddf84",
+    "9936ec9c-21a3-576e-bed4-79596e25f0ec",
+    "43570a30-9451-548a-a371-56d4701accb9"
+   ],
+   "frequently_bought": [
+    "dbc4c0e4-885e-56a3-865f-66b27bc64369",
+    "afd7a2a1-ff53-545d-9d36-f0acf01f594b"
+   ],
+   "is_active": true,
+   "created_at": "2026-07-11T09:00:00Z"
+  },
+  {
+   "id": "afd7a2a1-ff53-545d-9d36-f0acf01f594b",
+   "slug": "toyota-motor-oil-5w-30-sp-4l",
+   "name": "Toyota Motor Oil 5W-30 SP 4L",
+   "part_number": "08880-13705",
+   "oem_numbers": [
+    "08880-13705"
+   ],
+   "brand_id": "822c26fd-458c-5e9f-aa42-3d9bd71568c7",
+   "category_id": "d6942989-6ba7-5b31-aa83-a05c7fca0b4f",
+   "grade": "genuine",
+   "price": 5400,
+   "trade_price": 4650,
+   "compare_at_price": 5900,
+   "stock_qty": 60,
+   "low_stock_threshold": 5,
+   "images": [
+    "/parts/engine-oil.svg"
+   ],
+   "universal": false,
+   "warranty_months": 0,
+   "popularity": 95,
+   "description": "Toyota Motor Oil 5W-30 SP 4L (08880-13705). Genuine manufacturer part in original packaging, sourced from authorised distributors. Checked against your vehicle before dispatch – contact us with your chassis number if unsure.",
+   "specs": {
+    "Viscosity": "5W-30",
+    "API": "SP / ILSAC GF-6A",
+    "Volume": "4 litres",
+    "Type": "Fully synthetic"
+   },
+   "fitment": [
+    "696adb1c-a9e5-50e3-9ce7-569e9e9b985e",
+    "1eb3c45c-4490-5b32-b1dd-cfcc1243d427",
+    "50ef0766-3359-54f7-8548-274aa38ddf84",
+    "9936ec9c-21a3-576e-bed4-79596e25f0ec",
+    "cb5f6768-16ca-5e55-b192-d9494fddb8fa",
+    "30432a5f-59dc-5e10-958a-d0a3c3a0d552",
+    "43570a30-9451-548a-a371-56d4701accb9",
+    "769bdc28-a00c-5063-8b62-deccfea76d43",
+    "e5a324b5-a25f-5cf5-a754-d007f32f8d56",
+    "a00d2acd-5597-5b2f-95b1-42a164ece59e",
+    "832041f3-4d07-534b-9d38-183f77c61b30"
+   ],
+   "frequently_bought": [
+    "dbc4c0e4-885e-56a3-865f-66b27bc64369",
+    "37fbc99b-7e6f-56c9-8933-e85335249c1a"
+   ],
+   "is_active": true,
+   "created_at": "2026-07-21T09:00:00Z"
+  },
+  {
+   "id": "eb937e08-f8b1-5a19-aa08-9ea5a10ea71e",
+   "slug": "nissan-oil-filter-hr-mr-engines",
+   "name": "Nissan Oil Filter – HR/MR Engines",
+   "part_number": "15208-65F0E",
+   "oem_numbers": [
+    "15208-65F0E",
+    "15208-65F0A"
+   ],
+   "brand_id": "6fbc9ec5-2cd6-58f9-8851-305dd21ca497",
+   "category_id": "d6942989-6ba7-5b31-aa83-a05c7fca0b4f",
+   "grade": "genuine",
+   "price": 1050,
+   "trade_price": 860,
+   "compare_at_price": null,
+   "stock_qty": 70,
+   "low_stock_threshold": 5,
+   "images": [
+    "/parts/oil-filter.svg"
+   ],
+   "universal": false,
+   "warranty_months": 3,
+   "popularity": 64,
+   "description": "Nissan Oil Filter – HR/MR Engines (15208-65F0E). Genuine manufacturer part in original packaging, sourced from authorised distributors. Checked against your vehicle before dispatch – contact us with your chassis number if unsure.",
+   "specs": {
+    "Type": "Spin-on",
+    "Thread": "M20 x 1.5",
+    "Height": "75 mm"
+   },
+   "fitment": [
+    "645820b5-81bf-5ba6-b62e-755f3ffdf133",
+    "2227e89b-94bd-5cc6-a009-0ffebaaee061",
+    "0bda87a0-a85a-5049-bd85-5eac7fe68823",
+    "e92337db-fb5e-5e16-9d02-dfc23da1873b"
+   ],
+   "frequently_bought": [
+    "8be6485c-9e6a-5088-8c4a-b88a3ae1b6dd"
+   ],
+   "is_active": true,
+   "created_at": "2026-07-31T09:00:00Z"
+  },
+  {
+   "id": "eb7796fa-f5bd-55be-8c0b-843e44947f57",
+   "slug": "mazda-oil-filter-demio-zy-ve",
+   "name": "Mazda Oil Filter – Demio ZY-VE",
+   "part_number": "B6Y1-14-302",
+   "oem_numbers": [
+    "B6Y1-14-302",
+    "B6Y1-14-302A"
+   ],
+   "brand_id": "ed2900c0-8483-5952-9f5d-792389d21101",
+   "category_id": "d6942989-6ba7-5b31-aa83-a05c7fca0b4f",
+   "grade": "genuine",
+   "price": 1100,
+   "trade_price": 900,
+   "compare_at_price": null,
+   "stock_qty": 30,
+   "low_stock_threshold": 5,
+   "images": [
+    "/parts/oil-filter.svg"
+   ],
+   "universal": false,
+   "warranty_months": 3,
+   "popularity": 40,
+   "description": "Mazda Oil Filter – Demio ZY-VE (B6Y1-14-302). Genuine manufacturer part in original packaging, sourced from authorised distributors. Checked against your vehicle before dispatch – contact us with your chassis number if unsure.",
+   "specs": {
+    "Type": "Spin-on",
+    "Thread": "3/4-16 UNF",
+    "Height": "79 mm"
+   },
+   "fitment": [
+    "ab967db8-3f18-5025-ae12-3ad549082715"
+   ],
+   "frequently_bought": [],
+   "is_active": true,
+   "created_at": "2026-08-10T09:00:00Z"
+  },
+  {
+   "id": "ea186e6a-13f3-5f9e-8ce6-2a02a2a12c66",
+   "slug": "subaru-oil-filter-ej20-fb20",
+   "name": "Subaru Oil Filter – EJ20 / FB20",
+   "part_number": "15208AA12A",
+   "oem_numbers": [
+    "15208AA12A",
+    "15208AA15A"
+   ],
+   "brand_id": "9fe74836-0836-5fcd-ab60-2bbd0be48646",
+   "category_id": "d6942989-6ba7-5b31-aa83-a05c7fca0b4f",
+   "grade": "genuine",
+   "price": 1350,
+   "trade_price": 1100,
+   "compare_at_price": null,
+   "stock_qty": 26,
+   "low_stock_threshold": 5,
+   "images": [
+    "/parts/oil-filter.svg"
+   ],
+   "universal": false,
+   "warranty_months": 3,
+   "popularity": 46,
+   "description": "Subaru Oil Filter – EJ20 / FB20 (15208AA12A). Genuine manufacturer part in original packaging, sourced from authorised distributors. Checked against your vehicle before dispatch – contact us with your chassis number if unsure.",
+   "specs": {
+    "Type": "Spin-on",
+    "Thread": "M20 x 1.5",
+    "Height": "65 mm"
+   },
+   "fitment": [
+    "deabbb22-a6ed-5d3a-bf4f-72921b8578eb",
+    "3754d6ec-6c3f-5045-aba5-d8d840ffd586"
+   ],
+   "frequently_bought": [],
+   "is_active": true,
+   "created_at": "2026-08-20T09:00:00Z"
+  },
+  {
+   "id": "f4d3a4b8-5378-5909-b4ad-1ce6e2e1b0b7",
+   "slug": "nissan-cvt-fluid-ns-2-4l",
+   "name": "Nissan CVT Fluid NS-2 4L",
+   "part_number": "KLE52-00004",
+   "oem_numbers": [
+    "KLE52-00004"
+   ],
+   "brand_id": "6fbc9ec5-2cd6-58f9-8851-305dd21ca497",
+   "category_id": "d6942989-6ba7-5b31-aa83-a05c7fca0b4f",
+   "grade": "genuine",
+   "price": 8900,
+   "trade_price": 7800,
+   "compare_at_price": null,
+   "stock_qty": 14,
+   "low_stock_threshold": 5,
+   "images": [
+    "/parts/cvt-fluid.svg"
+   ],
+   "universal": false,
+   "warranty_months": 0,
+   "popularity": 52,
+   "description": "Nissan CVT Fluid NS-2 4L (KLE52-00004). Genuine manufacturer part in original packaging, sourced from authorised distributors. Checked against your vehicle before dispatch – contact us with your chassis number if unsure.",
+   "specs": {
+    "Specification": "NS-2",
+    "Volume": "4 litres",
+    "Use": "Nissan CVT transmissions"
+   },
+   "fitment": [
+    "645820b5-81bf-5ba6-b62e-755f3ffdf133",
+    "0bda87a0-a85a-5049-bd85-5eac7fe68823"
+   ],
+   "frequently_bought": [],
+   "is_active": true,
+   "created_at": "2026-11-18T09:00:00Z"
+  },
+  {
+   "id": "0e46b4d7-a7dc-51be-8022-5fab0bf72741",
+   "slug": "isuzu-fuel-filter-d-max-4jj1",
+   "name": "Isuzu Fuel Filter – D-Max 4JJ1",
+   "part_number": "8-98159693-0",
+   "oem_numbers": [
+    "8-98159693-0"
+   ],
+   "brand_id": "22e16a3d-ee3c-571f-8c3e-e991fc912503",
+   "category_id": "d6942989-6ba7-5b31-aa83-a05c7fca0b4f",
+   "grade": "genuine",
+   "price": 2450,
+   "trade_price": 2050,
+   "compare_at_price": null,
+   "stock_qty": 22,
+   "low_stock_threshold": 5,
+   "images": [
+    "/parts/fuel-filter.svg"
+   ],
+   "universal": false,
+   "warranty_months": 3,
+   "popularity": 33,
+   "description": "Isuzu Fuel Filter – D-Max 4JJ1 (8-98159693-0). Genuine manufacturer part in original packaging, sourced from authorised distributors. Checked against your vehicle before dispatch – contact us with your chassis number if unsure.",
+   "specs": {
+    "Type": "Cartridge with water separator",
+    "Engine": "4JJ1-TC"
+   },
+   "fitment": [
+    "c009358d-3c92-5fa8-b554-62831a5c8513"
+   ],
+   "frequently_bought": [],
+   "is_active": true,
+   "created_at": "2026-11-23T09:00:00Z"
+  },
+  {
+   "id": "d9234f15-a851-5b27-8758-b0ebfeafdd86",
+   "slug": "sakura-oil-filter-c-5511-isuzu-nqr",
+   "name": "Sakura Oil Filter C-5511 – Isuzu NQR",
+   "part_number": "C-5511",
+   "oem_numbers": [
+    "8-97358720-0"
+   ],
+   "brand_id": "f0589cf9-2971-5762-931c-ec68ed6b78e6",
+   "category_id": "d6942989-6ba7-5b31-aa83-a05c7fca0b4f",
+   "grade": "oem",
+   "price": 2100,
+   "trade_price": 1700,
+   "compare_at_price": null,
+   "stock_qty": 18,
+   "low_stock_threshold": 5,
+   "images": [
+    "/parts/oil-filter.svg"
+   ],
+   "universal": false,
+   "warranty_months": 3,
+   "popularity": 29,
+   "description": "Sakura Oil Filter C-5511 – Isuzu NQR (C-5511). OEM-equivalent quality from a recognised original-equipment supplier – the same standard as the factory part at a better price. Checked against your vehicle before dispatch – contact us with your chassis number if unsure.",
+   "specs": {
+    "Type": "Spin-on",
+    "Engine": "4HK1",
+    "Cross reference": "8-97358720-0"
+   },
+   "fitment": [
+    "7502bb4b-eded-5f9e-a28e-0e20f385caab"
+   ],
+   "frequently_bought": [],
+   "is_active": true,
+   "created_at": "2026-12-06T09:00:00Z"
+  },
+  {
+   "id": "a30b128d-99cb-5d7f-b979-8f9a726683da",
+   "slug": "advics-front-brake-pads-fielder-premio",
+   "name": "Advics Front Brake Pads – Fielder / Premio",
+   "part_number": "A1N162",
+   "oem_numbers": [
+    "04465-12610",
+    "04465-12592"
+   ],
+   "brand_id": "abea0a87-1049-53ab-98c1-c1e1b7e4813b",
+   "category_id": "6ba1aaa2-ac20-56a0-bc95-183ce1b19a0b",
+   "grade": "oem",
+   "price": 4800,
+   "trade_price": 3950,
+   "compare_at_price": 5400,
+   "stock_qty": 38,
+   "low_stock_threshold": 5,
+   "images": [
+    "/parts/brake-pad.svg"
+   ],
+   "universal": false,
+   "warranty_months": 6,
+   "popularity": 88,
+   "description": "Advics Front Brake Pads – Fielder / Premio (A1N162). OEM-equivalent quality from a recognised original-equipment supplier – the same standard as the factory part at a better price. Checked against your vehicle before dispatch – contact us with your chassis number if unsure.",
+   "specs": {
+    "Position": "Front axle",
+    "Set": "4 pads (one axle)",
+    "Wear indicator": "Yes, acoustic",
+    "Material": "Low-metallic NAO"
+   },
+   "fitment": [
+    "50ef0766-3359-54f7-8548-274aa38ddf84",
+    "9936ec9c-21a3-576e-bed4-79596e25f0ec",
+    "43570a30-9451-548a-a371-56d4701accb9",
+    "832041f3-4d07-534b-9d38-183f77c61b30"
+   ],
+   "frequently_bought": [
+    "fbed5456-5d0b-50bb-9e4b-bd610de48102",
+    "4044d9fe-7ea0-5b15-b356-2fb829c29a2e"
+   ],
+   "is_active": true,
+   "created_at": "2026-07-01T09:00:00Z"
+  },
+  {
+   "id": "32d52dbf-e567-5433-ae13-563e6e63980b",
+   "slug": "front-brake-pads-probox-vitz",
+   "name": "Front Brake Pads – Probox / Vitz",
+   "part_number": "04465-52260",
+   "oem_numbers": [
+    "04465-52260",
+    "04465-52180"
+   ],
+   "brand_id": "822c26fd-458c-5e9f-aa42-3d9bd71568c7",
+   "category_id": "6ba1aaa2-ac20-56a0-bc95-183ce1b19a0b",
+   "grade": "genuine",
+   "price": 5600,
+   "trade_price": 4700,
+   "compare_at_price": null,
+   "stock_qty": 25,
+   "low_stock_threshold": 5,
+   "images": [
+    "/parts/brake-pad.svg"
+   ],
+   "universal": false,
+   "warranty_months": 6,
+   "popularity": 80,
+   "description": "Front Brake Pads – Probox / Vitz (04465-52260). Genuine manufacturer part in original packaging, sourced from authorised distributors. Checked against your vehicle before dispatch – contact us with your chassis number if unsure.",
+   "specs": {
+    "Position": "Front axle",
+    "Set": "4 pads (one axle)",
+    "Wear indicator": "Yes"
+   },
+   "fitment": [
+    "696adb1c-a9e5-50e3-9ce7-569e9e9b985e",
+    "1eb3c45c-4490-5b32-b1dd-cfcc1243d427",
+    "769bdc28-a00c-5063-8b62-deccfea76d43",
+    "cb5f6768-16ca-5e55-b192-d9494fddb8fa"
+   ],
+   "frequently_bought": [
+    "4044d9fe-7ea0-5b15-b356-2fb829c29a2e",
+    "e2026af1-d6e0-5c1a-8b28-c976be15d89e"
+   ],
+   "is_active": true,
+   "created_at": "2026-08-30T09:00:00Z"
+  },
+  {
+   "id": "1fb4d0cc-71cb-5735-9cdd-e7ac2181482e",
+   "slug": "fbk-front-brake-pads-probox-succeed",
+   "name": "FBK Front Brake Pads – Probox / Succeed",
+   "part_number": "FP2166",
+   "oem_numbers": [
+    "04465-52180"
+   ],
+   "brand_id": "5127e436-009f-52bf-b928-bb4ec4f746c2",
+   "category_id": "6ba1aaa2-ac20-56a0-bc95-183ce1b19a0b",
+   "grade": "budget",
+   "price": 2300,
+   "trade_price": 1850,
+   "compare_at_price": null,
+   "stock_qty": 60,
+   "low_stock_threshold": 5,
+   "images": [
+    "/parts/brake-pad.svg"
+   ],
+   "universal": false,
+   "warranty_months": 3,
+   "popularity": 70,
+   "description": "FBK Front Brake Pads – Probox / Succeed (FP2166). Budget-friendly aftermarket option, quality-checked by our team for everyday use. Checked against your vehicle before dispatch – contact us with your chassis number if unsure.",
+   "specs": {
+    "Position": "Front axle",
+    "Set": "4 pads (one axle)",
+    "Material": "Semi-metallic"
+   },
+   "fitment": [
+    "696adb1c-a9e5-50e3-9ce7-569e9e9b985e",
+    "1eb3c45c-4490-5b32-b1dd-cfcc1243d427"
+   ],
+   "frequently_bought": [
+    "4044d9fe-7ea0-5b15-b356-2fb829c29a2e"
+   ],
+   "is_active": true,
+   "created_at": "2026-09-19T09:00:00Z"
+  },
+  {
+   "id": "fbed5456-5d0b-50bb-9e4b-bd610de48102",
+   "slug": "aisin-front-brake-disc-rotors-pair-fielder",
+   "name": "Aisin Front Brake Disc Rotors (Pair) – Fielder",
+   "part_number": "DRT-109",
+   "oem_numbers": [
+    "43512-12620",
+    "43512-12630"
+   ],
+   "brand_id": "b5ba1f9c-656b-5dc6-83f3-60aaf75829a0",
+   "category_id": "6ba1aaa2-ac20-56a0-bc95-183ce1b19a0b",
+   "grade": "oem",
+   "price": 9800,
+   "trade_price": 8300,
+   "compare_at_price": null,
+   "stock_qty": 12,
+   "low_stock_threshold": 5,
+   "images": [
+    "/parts/brake-disc.svg"
+   ],
+   "universal": false,
+   "warranty_months": 6,
+   "popularity": 58,
+   "description": "Aisin Front Brake Disc Rotors (Pair) – Fielder (DRT-109). OEM-equivalent quality from a recognised original-equipment supplier – the same standard as the factory part at a better price. Checked against your vehicle before dispatch – contact us with your chassis number if unsure.",
+   "specs": {
+    "Position": "Front axle",
+    "Diameter": "255 mm",
+    "Thickness": "22 mm",
+    "Type": "Ventilated",
+    "Quantity": "2 discs"
+   },
+   "fitment": [
+    "50ef0766-3359-54f7-8548-274aa38ddf84",
+    "9936ec9c-21a3-576e-bed4-79596e25f0ec",
+    "43570a30-9451-548a-a371-56d4701accb9"
+   ],
+   "frequently_bought": [
+    "a30b128d-99cb-5d7f-b979-8f9a726683da",
+    "4044d9fe-7ea0-5b15-b356-2fb829c29a2e"
+   ],
+   "is_active": true,
+   "created_at": "2026-09-09T09:00:00Z"
+  },
+  {
+   "id": "68d55bb5-f452-5e8c-8481-059c7901764c",
+   "slug": "front-brake-pads-x-trail-t31",
+   "name": "Front Brake Pads – X-Trail T31",
+   "part_number": "D1060-JG00J",
+   "oem_numbers": [
+    "D1060-JG00J",
+    "D1060-JD00J"
+   ],
+   "brand_id": "6fbc9ec5-2cd6-58f9-8851-305dd21ca497",
+   "category_id": "6ba1aaa2-ac20-56a0-bc95-183ce1b19a0b",
+   "grade": "genuine",
+   "price": 7900,
+   "trade_price": 6700,
+   "compare_at_price": null,
+   "stock_qty": 10,
+   "low_stock_threshold": 5,
+   "images": [
+    "/parts/brake-pad.svg"
+   ],
+   "universal": false,
+   "warranty_months": 6,
+   "popularity": 49,
+   "description": "Front Brake Pads – X-Trail T31 (D1060-JG00J). Genuine manufacturer part in original packaging, sourced from authorised distributors. Checked against your vehicle before dispatch – contact us with your chassis number if unsure.",
+   "specs": {
+    "Position": "Front axle",
+    "Set": "4 pads (one axle)"
+   },
+   "fitment": [
+    "0bda87a0-a85a-5049-bd85-5eac7fe68823"
+   ],
+   "frequently_bought": [
+    "4044d9fe-7ea0-5b15-b356-2fb829c29a2e"
+   ],
+   "is_active": true,
+   "created_at": "2026-09-29T09:00:00Z"
+  },
+  {
+   "id": "e8f0065a-1def-517a-9719-f3601333a9d5",
+   "slug": "advics-front-brake-pads-forester-sh",
+   "name": "Advics Front Brake Pads – Forester SH",
+   "part_number": "SN915P",
+   "oem_numbers": [
+    "26296SA031",
+    "26296FG000"
+   ],
+   "brand_id": "abea0a87-1049-53ab-98c1-c1e1b7e4813b",
+   "category_id": "6ba1aaa2-ac20-56a0-bc95-183ce1b19a0b",
+   "grade": "oem",
+   "price": 6800,
+   "trade_price": 5700,
+   "compare_at_price": null,
+   "stock_qty": 8,
+   "low_stock_threshold": 5,
+   "images": [
+    "/parts/brake-pad.svg"
+   ],
+   "universal": false,
+   "warranty_months": 6,
+   "popularity": 37,
+   "description": "Advics Front Brake Pads – Forester SH (SN915P). OEM-equivalent quality from a recognised original-equipment supplier – the same standard as the factory part at a better price. Checked against your vehicle before dispatch – contact us with your chassis number if unsure.",
+   "specs": {
+    "Position": "Front axle",
+    "Set": "4 pads (one axle)"
+   },
+   "fitment": [
+    "deabbb22-a6ed-5d3a-bf4f-72921b8578eb"
+   ],
+   "frequently_bought": [],
+   "is_active": true,
+   "created_at": "2026-10-09T09:00:00Z"
+  },
+  {
+   "id": "4044d9fe-7ea0-5b15-b356-2fb829c29a2e",
+   "slug": "bosch-dot-4-brake-fluid-500ml",
+   "name": "Bosch DOT 4 Brake Fluid 500ml",
+   "part_number": "1987479106",
+   "oem_numbers": [],
+   "brand_id": "a8d2cd72-4ac8-502a-9f5e-17242e0f3c37",
+   "category_id": "6ba1aaa2-ac20-56a0-bc95-183ce1b19a0b",
+   "grade": "oem",
+   "price": 950,
+   "trade_price": 780,
+   "compare_at_price": null,
+   "stock_qty": 90,
+   "low_stock_threshold": 5,
+   "images": [
+    "/parts/brake-fluid.svg"
+   ],
+   "universal": true,
+   "warranty_months": 0,
+   "popularity": 74,
+   "description": "Bosch DOT 4 Brake Fluid 500ml (1987479106). OEM-equivalent quality from a recognised original-equipment supplier – the same standard as the factory part at a better price. Checked against your vehicle before dispatch – contact us with your chassis number if unsure.",
+   "specs": {
+    "Standard": "DOT 4",
+    "Volume": "500 ml",
+    "Boiling point": "≥ 230 °C"
+   },
+   "fitment": [],
+   "frequently_bought": [],
+   "is_active": true,
+   "created_at": "2026-10-19T09:00:00Z"
+  },
+  {
+   "id": "10abd0f6-f3cc-50a2-a896-3fa29830272e",
+   "slug": "nisshinbo-rear-brake-shoes-demio",
+   "name": "Nisshinbo Rear Brake Shoes – Demio",
+   "part_number": "NR2121",
+   "oem_numbers": [
+    "D651-26-38ZA"
+   ],
+   "brand_id": "2c8e9490-fec0-5299-808e-7f53268f3ffe",
+   "category_id": "6ba1aaa2-ac20-56a0-bc95-183ce1b19a0b",
+   "grade": "oem",
+   "price": 3200,
+   "trade_price": 2650,
+   "compare_at_price": null,
+   "stock_qty": 16,
+   "low_stock_threshold": 5,
+   "images": [
+    "/parts/brake-shoe.svg"
+   ],
+   "universal": false,
+   "warranty_months": 6,
+   "popularity": 31,
+   "description": "Nisshinbo Rear Brake Shoes – Demio (NR2121). OEM-equivalent quality from a recognised original-equipment supplier – the same standard as the factory part at a better price. Checked against your vehicle before dispatch – contact us with your chassis number if unsure.",
+   "specs": {
+    "Position": "Rear drum",
+    "Drum diameter": "200 mm",
+    "Set": "4 shoes"
+   },
+   "fitment": [
+    "ab967db8-3f18-5025-ae12-3ad549082715",
+    "701892dc-5e12-5a4d-9eb1-20fd8dea3675"
+   ],
+   "frequently_bought": [],
+   "is_active": true,
+   "created_at": "2026-12-10T09:00:00Z"
+  },
+  {
+   "id": "4990c1ec-e233-527d-b059-3802e6e77e54",
+   "slug": "kyb-excel-g-front-shock-absorber-fielder-right",
+   "name": "KYB Excel-G Front Shock Absorber – Fielder (Right)",
+   "part_number": "339044",
+   "oem_numbers": [
+    "48510-12E40"
+   ],
+   "brand_id": "b22d0eb0-c548-54a5-9998-b8d2d03bd666",
+   "category_id": "81750c6c-0961-5f4f-a3f6-ed82f2f6575a",
+   "grade": "oem",
+   "price": 8400,
+   "trade_price": 7100,
+   "compare_at_price": null,
+   "stock_qty": 14,
+   "low_stock_threshold": 5,
+   "images": [
+    "/parts/shock.svg"
+   ],
+   "universal": false,
+   "warranty_months": 12,
+   "popularity": 66,
+   "description": "KYB Excel-G Front Shock Absorber – Fielder (Right) (339044). OEM-equivalent quality from a recognised original-equipment supplier – the same standard as the factory part at a better price. Checked against your vehicle before dispatch – contact us with your chassis number if unsure.",
+   "specs": {
+    "Position": "Front right",
+    "Type": "Twin-tube gas",
+    "Sold as": "Single unit"
+   },
+   "fitment": [
+    "50ef0766-3359-54f7-8548-274aa38ddf84",
+    "43570a30-9451-548a-a371-56d4701accb9"
+   ],
+   "frequently_bought": [
+    "e2026af1-d6e0-5c1a-8b28-c976be15d89e",
+    "d7bc73f4-2adb-58d3-ac30-5dd257004b79"
+   ],
+   "is_active": true,
+   "created_at": "2026-09-14T09:00:00Z"
+  },
+  {
+   "id": "83b03844-500e-507f-812e-f36e94f8b87f",
+   "slug": "kyb-front-shock-absorber-probox",
+   "name": "KYB Front Shock Absorber – Probox",
+   "part_number": "333421",
+   "oem_numbers": [
+    "48510-52J30"
+   ],
+   "brand_id": "b22d0eb0-c548-54a5-9998-b8d2d03bd666",
+   "category_id": "81750c6c-0961-5f4f-a3f6-ed82f2f6575a",
+   "grade": "oem",
+   "price": 7200,
+   "trade_price": 6050,
+   "compare_at_price": null,
+   "stock_qty": 4,
+   "low_stock_threshold": 5,
+   "images": [
+    "/parts/shock.svg"
+   ],
+   "universal": false,
+   "warranty_months": 12,
+   "popularity": 72,
+   "description": "KYB Front Shock Absorber – Probox (333421). OEM-equivalent quality from a recognised original-equipment supplier – the same standard as the factory part at a better price. Checked against your vehicle before dispatch – contact us with your chassis number if unsure.",
+   "specs": {
+    "Position": "Front, left or right",
+    "Type": "Twin-tube gas",
+    "Sold as": "Single unit"
+   },
+   "fitment": [
+    "696adb1c-a9e5-50e3-9ce7-569e9e9b985e"
+   ],
+   "frequently_bought": [
+    "e2026af1-d6e0-5c1a-8b28-c976be15d89e",
+    "1fb4d0cc-71cb-5735-9cdd-e7ac2181482e"
+   ],
+   "is_active": true,
+   "created_at": "2026-09-24T09:00:00Z"
+  },
+  {
+   "id": "e2026af1-d6e0-5c1a-8b28-c976be15d89e",
+   "slug": "555-front-stabilizer-link",
+   "name": "555 Front Stabilizer Link",
+   "part_number": "SL-T225",
+   "oem_numbers": [
+    "48820-52010",
+    "48820-52011"
+   ],
+   "brand_id": "c04953f0-8859-519e-9486-12d37e79e5ee",
+   "category_id": "81750c6c-0961-5f4f-a3f6-ed82f2f6575a",
+   "grade": "oem",
+   "price": 1850,
+   "trade_price": 1500,
+   "compare_at_price": null,
+   "stock_qty": 80,
+   "low_stock_threshold": 5,
+   "images": [
+    "/parts/link.svg"
+   ],
+   "universal": false,
+   "warranty_months": 6,
+   "popularity": 84,
+   "description": "555 Front Stabilizer Link (SL-T225). OEM-equivalent quality from a recognised original-equipment supplier – the same standard as the factory part at a better price. Checked against your vehicle before dispatch – contact us with your chassis number if unsure.",
+   "specs": {
+    "Position": "Front, left or right",
+    "Length": "255 mm"
+   },
+   "fitment": [
+    "696adb1c-a9e5-50e3-9ce7-569e9e9b985e",
+    "769bdc28-a00c-5063-8b62-deccfea76d43",
+    "cb5f6768-16ca-5e55-b192-d9494fddb8fa",
+    "50ef0766-3359-54f7-8548-274aa38ddf84"
+   ],
+   "frequently_bought": [],
+   "is_active": true,
+   "created_at": "2026-10-04T09:00:00Z"
+  },
+  {
+   "id": "d7bc73f4-2adb-58d3-ac30-5dd257004b79",
+   "slug": "tie-rod-end-premio-fielder",
+   "name": "Tie Rod End – Premio / Fielder",
+   "part_number": "45046-29625",
+   "oem_numbers": [
+    "45046-29625"
+   ],
+   "brand_id": "822c26fd-458c-5e9f-aa42-3d9bd71568c7",
+   "category_id": "81750c6c-0961-5f4f-a3f6-ed82f2f6575a",
+   "grade": "genuine",
+   "price": 2900,
+   "trade_price": 2400,
+   "compare_at_price": null,
+   "stock_qty": 20,
+   "low_stock_threshold": 5,
+   "images": [
+    "/parts/tie-rod.svg"
+   ],
+   "universal": false,
+   "warranty_months": 6,
+   "popularity": 43,
+   "description": "Tie Rod End – Premio / Fielder (45046-29625). Genuine manufacturer part in original packaging, sourced from authorised distributors. Checked against your vehicle before dispatch – contact us with your chassis number if unsure.",
+   "specs": {
+    "Position": "Outer, left or right",
+    "Thread": "M14 x 1.5"
+   },
+   "fitment": [
+    "43570a30-9451-548a-a371-56d4701accb9",
+    "50ef0766-3359-54f7-8548-274aa38ddf84",
+    "9936ec9c-21a3-576e-bed4-79596e25f0ec"
+   ],
+   "frequently_bought": [],
+   "is_active": true,
+   "created_at": "2026-10-14T09:00:00Z"
+  },
+  {
+   "id": "9d8e1501-a37e-56a3-980c-16fd9764a47d",
+   "slug": "555-lower-ball-joint-d-max",
+   "name": "555 Lower Ball Joint – D-Max",
+   "part_number": "SB-5332",
+   "oem_numbers": [
+    "8-97365074-0"
+   ],
+   "brand_id": "c04953f0-8859-519e-9486-12d37e79e5ee",
+   "category_id": "81750c6c-0961-5f4f-a3f6-ed82f2f6575a",
+   "grade": "oem",
+   "price": 3600,
+   "trade_price": 3000,
+   "compare_at_price": null,
+   "stock_qty": 24,
+   "low_stock_threshold": 5,
+   "images": [
+    "/parts/ball-joint.svg"
+   ],
+   "universal": false,
+   "warranty_months": 6,
+   "popularity": 27,
+   "description": "555 Lower Ball Joint – D-Max (SB-5332). OEM-equivalent quality from a recognised original-equipment supplier – the same standard as the factory part at a better price. Checked against your vehicle before dispatch – contact us with your chassis number if unsure.",
+   "specs": {
+    "Position": "Front lower, left or right"
+   },
+   "fitment": [
+    "c009358d-3c92-5fa8-b554-62831a5c8513"
+   ],
+   "frequently_bought": [],
+   "is_active": true,
+   "created_at": "2026-12-12T09:00:00Z"
+  },
+  {
+   "id": "c8d11141-135e-51b0-ba0c-6275f337c800",
+   "slug": "denso-iridium-spark-plug-sk16r11",
+   "name": "Denso Iridium Spark Plug SK16R11",
+   "part_number": "SK16R11",
+   "oem_numbers": [
+    "90919-01253"
+   ],
+   "brand_id": "95fe2ffe-4f93-5a97-b2d3-c994ffdf187e",
+   "category_id": "95c421c3-f9a5-5ec9-894d-385d6ad843e8",
+   "grade": "oem",
+   "price": 1650,
+   "trade_price": 1380,
+   "compare_at_price": null,
+   "stock_qty": 200,
+   "low_stock_threshold": 5,
+   "images": [
+    "/parts/spark-plug.svg"
+   ],
+   "universal": false,
+   "warranty_months": 0,
+   "popularity": 93,
+   "description": "Denso Iridium Spark Plug SK16R11 (SK16R11). OEM-equivalent quality from a recognised original-equipment supplier – the same standard as the factory part at a better price. Checked against your vehicle before dispatch – contact us with your chassis number if unsure.",
+   "specs": {
+    "Electrode": "Iridium",
+    "Gap": "1.1 mm",
+    "Thread": "M14 x 1.25",
+    "Sold as": "Single plug"
+   },
+   "fitment": [
+    "696adb1c-a9e5-50e3-9ce7-569e9e9b985e",
+    "1eb3c45c-4490-5b32-b1dd-cfcc1243d427",
+    "50ef0766-3359-54f7-8548-274aa38ddf84",
+    "9936ec9c-21a3-576e-bed4-79596e25f0ec",
+    "cb5f6768-16ca-5e55-b192-d9494fddb8fa",
+    "30432a5f-59dc-5e10-958a-d0a3c3a0d552",
+    "43570a30-9451-548a-a371-56d4701accb9",
+    "769bdc28-a00c-5063-8b62-deccfea76d43",
+    "e5a324b5-a25f-5cf5-a754-d007f32f8d56",
+    "a00d2acd-5597-5b2f-95b1-42a164ece59e",
+    "832041f3-4d07-534b-9d38-183f77c61b30"
+   ],
+   "frequently_bought": [
+    "dbc4c0e4-885e-56a3-865f-66b27bc64369",
+    "37fbc99b-7e6f-56c9-8933-e85335249c1a"
+   ],
+   "is_active": true,
+   "created_at": "2026-06-11T09:00:00Z"
+  },
+  {
+   "id": "8be6485c-9e6a-5088-8c4a-b88a3ae1b6dd",
+   "slug": "ngk-laser-iridium-spark-plug-dilkar6a11",
+   "name": "NGK Laser Iridium Spark Plug DILKAR6A11",
+   "part_number": "DILKAR6A11",
+   "oem_numbers": [
+    "22401-ED815"
+   ],
+   "brand_id": "7b570024-2243-53d4-b628-e535b2168aff",
+   "category_id": "95c421c3-f9a5-5ec9-894d-385d6ad843e8",
+   "grade": "oem",
+   "price": 1900,
+   "trade_price": 1600,
+   "compare_at_price": null,
+   "stock_qty": 120,
+   "low_stock_threshold": 5,
+   "images": [
+    "/parts/spark-plug.svg"
+   ],
+   "universal": false,
+   "warranty_months": 0,
+   "popularity": 61,
+   "description": "NGK Laser Iridium Spark Plug DILKAR6A11 (DILKAR6A11). OEM-equivalent quality from a recognised original-equipment supplier – the same standard as the factory part at a better price. Checked against your vehicle before dispatch – contact us with your chassis number if unsure.",
+   "specs": {
+    "Electrode": "Iridium / Platinum",
+    "Gap": "1.1 mm",
+    "Thread": "M12 x 1.25",
+    "Sold as": "Single plug"
+   },
+   "fitment": [
+    "645820b5-81bf-5ba6-b62e-755f3ffdf133",
+    "2227e89b-94bd-5cc6-a009-0ffebaaee061",
+    "0bda87a0-a85a-5049-bd85-5eac7fe68823",
+    "e92337db-fb5e-5e16-9d02-dfc23da1873b"
+   ],
+   "frequently_bought": [],
+   "is_active": true,
+   "created_at": "2026-10-24T09:00:00Z"
+  },
+  {
+   "id": "7e46dfc2-5a43-5ddb-a9bb-ad7fce9b1a94",
+   "slug": "front-engine-mount-fielder-premio",
+   "name": "Front Engine Mount – Fielder / Premio",
+   "part_number": "12361-21070",
+   "oem_numbers": [
+    "12361-21070"
+   ],
+   "brand_id": "822c26fd-458c-5e9f-aa42-3d9bd71568c7",
+   "category_id": "95c421c3-f9a5-5ec9-894d-385d6ad843e8",
+   "grade": "genuine",
+   "price": 6900,
+   "trade_price": 5850,
+   "compare_at_price": null,
+   "stock_qty": 9,
+   "low_stock_threshold": 5,
+   "images": [
+    "/parts/engine-mount.svg"
+   ],
+   "universal": false,
+   "warranty_months": 6,
+   "popularity": 35,
+   "description": "Front Engine Mount – Fielder / Premio (12361-21070). Genuine manufacturer part in original packaging, sourced from authorised distributors. Checked against your vehicle before dispatch – contact us with your chassis number if unsure.",
+   "specs": {
+    "Position": "Front",
+    "Type": "Hydraulic"
+   },
+   "fitment": [
+    "50ef0766-3359-54f7-8548-274aa38ddf84",
+    "43570a30-9451-548a-a371-56d4701accb9"
+   ],
+   "frequently_bought": [],
+   "is_active": true,
+   "created_at": "2026-10-29T09:00:00Z"
+  },
+  {
+   "id": "9c19621e-03be-544a-9525-bb88fe05971b",
+   "slug": "exedy-clutch-kit-probox-manual",
+   "name": "Exedy Clutch Kit – Probox (Manual)",
+   "part_number": "TYK2069",
+   "oem_numbers": [
+    "31250-52070",
+    "31210-52050"
+   ],
+   "brand_id": "7e237013-c430-5d66-afbf-c9d7afd2f6a2",
+   "category_id": "95c421c3-f9a5-5ec9-894d-385d6ad843e8",
+   "grade": "oem",
+   "price": 14500,
+   "trade_price": 12300,
+   "compare_at_price": null,
+   "stock_qty": 6,
+   "low_stock_threshold": 5,
+   "images": [
+    "/parts/clutch.svg"
+   ],
+   "universal": false,
+   "warranty_months": 12,
+   "popularity": 41,
+   "description": "Exedy Clutch Kit – Probox (Manual) (TYK2069). OEM-equivalent quality from a recognised original-equipment supplier – the same standard as the factory part at a better price. Checked against your vehicle before dispatch – contact us with your chassis number if unsure.",
+   "specs": {
+    "Includes": "Disc, pressure plate, release bearing",
+    "Disc diameter": "200 mm"
+   },
+   "fitment": [
+    "696adb1c-a9e5-50e3-9ce7-569e9e9b985e",
+    "1eb3c45c-4490-5b32-b1dd-cfcc1243d427"
+   ],
+   "frequently_bought": [],
+   "is_active": true,
+   "created_at": "2026-11-03T09:00:00Z"
+  },
+  {
+   "id": "ce6b6dd7-a185-564a-9394-b49015019c5f",
+   "slug": "aisin-water-pump-toyota-1nz",
+   "name": "Aisin Water Pump – Toyota 1NZ",
+   "part_number": "WPT-110",
+   "oem_numbers": [
+    "16100-29415",
+    "16100-29085"
+   ],
+   "brand_id": "b5ba1f9c-656b-5dc6-83f3-60aaf75829a0",
+   "category_id": "95c421c3-f9a5-5ec9-894d-385d6ad843e8",
+   "grade": "oem",
+   "price": 5900,
+   "trade_price": 4950,
+   "compare_at_price": 6500,
+   "stock_qty": 11,
+   "low_stock_threshold": 5,
+   "images": [
+    "/parts/water-pump.svg"
+   ],
+   "universal": false,
+   "warranty_months": 12,
+   "popularity": 50,
+   "description": "Aisin Water Pump – Toyota 1NZ (WPT-110). OEM-equivalent quality from a recognised original-equipment supplier – the same standard as the factory part at a better price. Checked against your vehicle before dispatch – contact us with your chassis number if unsure.",
+   "specs": {
+    "Gasket": "Included",
+    "Impeller": "Metal"
+   },
+   "fitment": [
+    "696adb1c-a9e5-50e3-9ce7-569e9e9b985e",
+    "1eb3c45c-4490-5b32-b1dd-cfcc1243d427",
+    "50ef0766-3359-54f7-8548-274aa38ddf84",
+    "9936ec9c-21a3-576e-bed4-79596e25f0ec",
+    "cb5f6768-16ca-5e55-b192-d9494fddb8fa",
+    "30432a5f-59dc-5e10-958a-d0a3c3a0d552",
+    "43570a30-9451-548a-a371-56d4701accb9"
+   ],
+   "frequently_bought": [
+    "5d3cbd9c-2607-593f-8fa2-aa6a70001ef9",
+    "b6f9a9bd-0ad2-54de-99bf-ecf910f14a46"
+   ],
+   "is_active": true,
+   "created_at": "2026-11-08T09:00:00Z"
+  },
+  {
+   "id": "b6f9a9bd-0ad2-54de-99bf-ecf910f14a46",
+   "slug": "bando-fan-belt-7pk1160",
+   "name": "Bando Fan Belt 7PK1160",
+   "part_number": "7PK1160",
+   "oem_numbers": [
+    "90916-02500"
+   ],
+   "brand_id": "da37eee6-a9ca-5875-b04b-2931e8f1582c",
+   "category_id": "95c421c3-f9a5-5ec9-894d-385d6ad843e8",
+   "grade": "oem",
+   "price": 2200,
+   "trade_price": 1800,
+   "compare_at_price": null,
+   "stock_qty": 35,
+   "low_stock_threshold": 5,
+   "images": [
+    "/parts/belt.svg"
+   ],
+   "universal": false,
+   "warranty_months": 6,
+   "popularity": 38,
+   "description": "Bando Fan Belt 7PK1160 (7PK1160). OEM-equivalent quality from a recognised original-equipment supplier – the same standard as the factory part at a better price. Checked against your vehicle before dispatch – contact us with your chassis number if unsure.",
+   "specs": {
+    "Ribs": "7",
+    "Length": "1160 mm"
+   },
+   "fitment": [
+    "50ef0766-3359-54f7-8548-274aa38ddf84",
+    "43570a30-9451-548a-a371-56d4701accb9",
+    "696adb1c-a9e5-50e3-9ce7-569e9e9b985e"
+   ],
+   "frequently_bought": [],
+   "is_active": true,
+   "created_at": "2026-12-14T09:00:00Z"
+  },
+  {
+   "id": "b18ca892-8433-558e-bba8-1a400c75b9e9",
+   "slug": "chloride-exide-ns40zl-battery-maintenance-free",
+   "name": "Chloride Exide NS40ZL Battery (Maintenance-free)",
+   "part_number": "NS40ZL-MF",
+   "oem_numbers": [],
+   "brand_id": "bd7eb826-90ac-55d3-937f-e68c9c85a497",
+   "category_id": "d2961428-e96a-5da0-8d35-7be2b1d58549",
+   "grade": "oem",
+   "price": 8900,
+   "trade_price": 7600,
+   "compare_at_price": null,
+   "stock_qty": 18,
+   "low_stock_threshold": 5,
+   "images": [
+    "/parts/battery.svg"
+   ],
+   "universal": false,
+   "warranty_months": 12,
+   "popularity": 79,
+   "description": "Chloride Exide NS40ZL Battery (Maintenance-free) (NS40ZL-MF). OEM-equivalent quality from a recognised original-equipment supplier – the same standard as the factory part at a better price. Checked against your vehicle before dispatch – contact us with your chassis number if unsure.",
+   "specs": {
+    "Capacity": "35 Ah",
+    "CCA": "300 A",
+    "Terminal": "Left positive (L)",
+    "Warranty": "12 months"
+   },
+   "fitment": [
+    "769bdc28-a00c-5063-8b62-deccfea76d43",
+    "e5a324b5-a25f-5cf5-a754-d007f32f8d56",
+    "a00d2acd-5597-5b2f-95b1-42a164ece59e",
+    "645820b5-81bf-5ba6-b62e-755f3ffdf133",
+    "2227e89b-94bd-5cc6-a009-0ffebaaee061",
+    "ab967db8-3f18-5025-ae12-3ad549082715",
+    "701892dc-5e12-5a4d-9eb1-20fd8dea3675",
+    "ea73606c-6b6f-5271-ac21-75f1fc07108b",
+    "5a561997-17c6-5291-8504-5691f40d6b8a"
+   ],
+   "frequently_bought": [],
+   "is_active": true,
+   "created_at": "2026-08-25T09:00:00Z"
+  },
+  {
+   "id": "b2dd42fe-bd5c-5916-9dc7-5f3fec9f62e5",
+   "slug": "gs-yuasa-55d23l-battery",
+   "name": "GS Yuasa 55D23L Battery",
+   "part_number": "55D23L-MF",
+   "oem_numbers": [],
+   "brand_id": "f6d515c5-387a-5450-89ef-acec8aca1924",
+   "category_id": "d2961428-e96a-5da0-8d35-7be2b1d58549",
+   "grade": "oem",
+   "price": 13800,
+   "trade_price": 11900,
+   "compare_at_price": null,
+   "stock_qty": 10,
+   "low_stock_threshold": 5,
+   "images": [
+    "/parts/battery.svg"
+   ],
+   "universal": false,
+   "warranty_months": 18,
+   "popularity": 57,
+   "description": "GS Yuasa 55D23L Battery (55D23L-MF). OEM-equivalent quality from a recognised original-equipment supplier – the same standard as the factory part at a better price. Checked against your vehicle before dispatch – contact us with your chassis number if unsure.",
+   "specs": {
+    "Capacity": "60 Ah",
+    "CCA": "440 A",
+    "Terminal": "Left positive (L)"
+   },
+   "fitment": [
+    "0bda87a0-a85a-5049-bd85-5eac7fe68823",
+    "e92337db-fb5e-5e16-9d02-dfc23da1873b",
+    "deabbb22-a6ed-5d3a-bf4f-72921b8578eb",
+    "3754d6ec-6c3f-5045-aba5-d8d840ffd586",
+    "832041f3-4d07-534b-9d38-183f77c61b30",
+    "4a0a29c1-cef3-5e14-bffa-e1d3673a327e",
+    "af3a43a0-0c9f-5bb0-b335-ca7fdfa070ce"
+   ],
+   "frequently_bought": [],
+   "is_active": true,
+   "created_at": "2026-11-13T09:00:00Z"
+  },
+  {
+   "id": "269398cf-0dcb-54dc-a9f8-a8870b2f7734",
+   "slug": "philips-x-tremevision-h4-bulbs-pair",
+   "name": "Philips X-tremeVision H4 Bulbs (Pair)",
+   "part_number": "12342XVPS2",
+   "oem_numbers": [],
+   "brand_id": "4bad8fcd-3ab1-5da0-851e-8d581c2a7be3",
+   "category_id": "d2961428-e96a-5da0-8d35-7be2b1d58549",
+   "grade": "oem",
+   "price": 2600,
+   "trade_price": 2150,
+   "compare_at_price": 3200,
+   "stock_qty": 40,
+   "low_stock_threshold": 5,
+   "images": [
+    "/parts/bulb.svg"
+   ],
+   "universal": false,
+   "warranty_months": 0,
+   "popularity": 45,
+   "description": "Philips X-tremeVision H4 Bulbs (Pair) (12342XVPS2). OEM-equivalent quality from a recognised original-equipment supplier – the same standard as the factory part at a better price. Checked against your vehicle before dispatch – contact us with your chassis number if unsure.",
+   "specs": {
+    "Fitting": "H4 / P43t",
+    "Power": "60/55 W",
+    "Brightness": "Up to +150%"
+   },
+   "fitment": [
+    "696adb1c-a9e5-50e3-9ce7-569e9e9b985e",
+    "769bdc28-a00c-5063-8b62-deccfea76d43",
+    "cb5f6768-16ca-5e55-b192-d9494fddb8fa",
+    "645820b5-81bf-5ba6-b62e-755f3ffdf133",
+    "ea73606c-6b6f-5271-ac21-75f1fc07108b",
+    "c009358d-3c92-5fa8-b554-62831a5c8513"
+   ],
+   "frequently_bought": [],
+   "is_active": true,
+   "created_at": "2026-12-16T09:00:00Z"
+  },
+  {
+   "id": "5d3cbd9c-2607-593f-8fa2-aa6a70001ef9",
+   "slug": "toyota-super-long-life-coolant-2l-pink",
+   "name": "Toyota Super Long Life Coolant 2L (Pink)",
+   "part_number": "08889-80070",
+   "oem_numbers": [
+    "08889-80070"
+   ],
+   "brand_id": "822c26fd-458c-5e9f-aa42-3d9bd71568c7",
+   "category_id": "af12476d-96e4-5b5c-a08c-8eee44e9e2c3",
+   "grade": "genuine",
+   "price": 2400,
+   "trade_price": 2000,
+   "compare_at_price": null,
+   "stock_qty": 55,
+   "low_stock_threshold": 5,
+   "images": [
+    "/parts/coolant.svg"
+   ],
+   "universal": false,
+   "warranty_months": 0,
+   "popularity": 69,
+   "description": "Toyota Super Long Life Coolant 2L (Pink) (08889-80070). Genuine manufacturer part in original packaging, sourced from authorised distributors. Checked against your vehicle before dispatch – contact us with your chassis number if unsure.",
+   "specs": {
+    "Type": "Pre-mixed 50/50",
+    "Volume": "2 litres",
+    "Colour": "Pink"
+   },
+   "fitment": [
+    "696adb1c-a9e5-50e3-9ce7-569e9e9b985e",
+    "1eb3c45c-4490-5b32-b1dd-cfcc1243d427",
+    "50ef0766-3359-54f7-8548-274aa38ddf84",
+    "9936ec9c-21a3-576e-bed4-79596e25f0ec",
+    "cb5f6768-16ca-5e55-b192-d9494fddb8fa",
+    "30432a5f-59dc-5e10-958a-d0a3c3a0d552",
+    "43570a30-9451-548a-a371-56d4701accb9",
+    "769bdc28-a00c-5063-8b62-deccfea76d43",
+    "e5a324b5-a25f-5cf5-a754-d007f32f8d56",
+    "a00d2acd-5597-5b2f-95b1-42a164ece59e",
+    "832041f3-4d07-534b-9d38-183f77c61b30"
+   ],
+   "frequently_bought": [],
+   "is_active": true,
+   "created_at": "2026-07-26T09:00:00Z"
+  },
+  {
+   "id": "f2c385ce-47e7-5268-98cf-6a4f70e6f527",
+   "slug": "koyo-radiator-probox-fielder-automatic",
+   "name": "Koyo Radiator – Probox / Fielder (Automatic)",
+   "part_number": "PL010845",
+   "oem_numbers": [
+    "16400-21240",
+    "16400-21150"
+   ],
+   "brand_id": "fd39e13b-2fe9-56c7-af1b-88c8b9a783c8",
+   "category_id": "af12476d-96e4-5b5c-a08c-8eee44e9e2c3",
+   "grade": "oem",
+   "price": 13500,
+   "trade_price": 11400,
+   "compare_at_price": null,
+   "stock_qty": 5,
+   "low_stock_threshold": 5,
+   "images": [
+    "/parts/radiator.svg"
+   ],
+   "universal": false,
+   "warranty_months": 12,
+   "popularity": 36,
+   "description": "Koyo Radiator – Probox / Fielder (Automatic) (PL010845). OEM-equivalent quality from a recognised original-equipment supplier – the same standard as the factory part at a better price. Checked against your vehicle before dispatch – contact us with your chassis number if unsure.",
+   "specs": {
+    "Transmission": "Automatic",
+    "Core": "Aluminium / plastic tanks",
+    "Core size": "350 x 655 mm"
+   },
+   "fitment": [
+    "696adb1c-a9e5-50e3-9ce7-569e9e9b985e",
+    "50ef0766-3359-54f7-8548-274aa38ddf84"
+   ],
+   "frequently_bought": [
+    "5d3cbd9c-2607-593f-8fa2-aa6a70001ef9"
+   ],
+   "is_active": true,
+   "created_at": "2026-11-28T09:00:00Z"
+  },
+  {
+   "id": "c13d964f-54ea-5b37-8d18-1c7530bd544e",
+   "slug": "koito-headlamp-fielder-nze141-left",
+   "name": "Koito Headlamp – Fielder NZE141 (Left)",
+   "part_number": "12-524",
+   "oem_numbers": [
+    "81170-12A90"
+   ],
+   "brand_id": "aa6687ad-ab56-5d6d-b14f-540d144aaab6",
+   "category_id": "a0d81b52-6d88-5323-956e-b1ed7126982a",
+   "grade": "oem",
+   "price": 16500,
+   "trade_price": 14000,
+   "compare_at_price": null,
+   "stock_qty": 3,
+   "low_stock_threshold": 5,
+   "images": [
+    "/parts/headlamp.svg"
+   ],
+   "universal": false,
+   "warranty_months": 6,
+   "popularity": 30,
+   "description": "Koito Headlamp – Fielder NZE141 (Left) (12-524). OEM-equivalent quality from a recognised original-equipment supplier – the same standard as the factory part at a better price. Checked against your vehicle before dispatch – contact us with your chassis number if unsure.",
+   "specs": {
+    "Side": "Left (passenger)",
+    "Bulb type": "HID / H4 variant – confirm with us",
+    "Levelling": "Manual"
+   },
+   "fitment": [
+    "50ef0766-3359-54f7-8548-274aa38ddf84"
+   ],
+   "frequently_bought": [],
+   "is_active": true,
+   "created_at": "2026-12-03T09:00:00Z"
+  },
+  {
+   "id": "10f562c8-45b5-54c6-81e2-818126000b76",
+   "slug": "bosch-aerotwin-wiper-blade-set-26-16",
+   "name": "Bosch Aerotwin Wiper Blade Set 26\"/16\"",
+   "part_number": "A929S",
+   "oem_numbers": [],
+   "brand_id": "a8d2cd72-4ac8-502a-9f5e-17242e0f3c37",
+   "category_id": "a0d81b52-6d88-5323-956e-b1ed7126982a",
+   "grade": "oem",
+   "price": 3400,
+   "trade_price": 2800,
+   "compare_at_price": null,
+   "stock_qty": 30,
+   "low_stock_threshold": 5,
+   "images": [
+    "/parts/wiper.svg"
+   ],
+   "universal": false,
+   "warranty_months": 0,
+   "popularity": 53,
+   "description": "Bosch Aerotwin Wiper Blade Set 26\"/16\" (A929S). OEM-equivalent quality from a recognised original-equipment supplier – the same standard as the factory part at a better price. Checked against your vehicle before dispatch – contact us with your chassis number if unsure.",
+   "specs": {
+    "Sizes": "650 mm + 400 mm",
+    "Type": "Flat blade",
+    "Connector": "Hook"
+   },
+   "fitment": [
+    "50ef0766-3359-54f7-8548-274aa38ddf84",
+    "9936ec9c-21a3-576e-bed4-79596e25f0ec",
+    "43570a30-9451-548a-a371-56d4701accb9",
+    "832041f3-4d07-534b-9d38-183f77c61b30"
+   ],
+   "frequently_bought": [],
+   "is_active": true,
+   "created_at": "2026-12-08T09:00:00Z"
+  },
+  {
+   "id": "5563413c-15f4-5c75-8a09-186439481018",
+   "slug": "bridgestone-ecopia-ep150-185-65-r15",
+   "name": "Bridgestone Ecopia EP150 185/65 R15",
+   "part_number": "EP150-1856515",
+   "oem_numbers": [],
+   "brand_id": "af19da82-97fd-544a-b3e8-1606b95a87b2",
+   "category_id": "84005396-3f2c-5c2d-bd71-994cb74f4378",
+   "grade": "oem",
+   "price": 11800,
+   "trade_price": 10200,
+   "compare_at_price": null,
+   "stock_qty": 32,
+   "low_stock_threshold": 5,
+   "images": [
+    "/parts/tyre.svg"
+   ],
+   "universal": false,
+   "warranty_months": 0,
+   "popularity": 76,
+   "description": "Bridgestone Ecopia EP150 185/65 R15 (EP150-1856515). OEM-equivalent quality from a recognised original-equipment supplier – the same standard as the factory part at a better price. Checked against your vehicle before dispatch – contact us with your chassis number if unsure.",
+   "specs": {
+    "Size": "185/65 R15",
+    "Load / speed": "88H",
+    "Sold as": "Single tyre"
+   },
+   "fitment": [
+    "50ef0766-3359-54f7-8548-274aa38ddf84",
+    "9936ec9c-21a3-576e-bed4-79596e25f0ec",
+    "30432a5f-59dc-5e10-958a-d0a3c3a0d552",
+    "43570a30-9451-548a-a371-56d4701accb9",
+    "2227e89b-94bd-5cc6-a009-0ffebaaee061"
+   ],
+   "frequently_bought": [],
+   "is_active": true,
+   "created_at": "2026-09-04T09:00:00Z"
+  },
+  {
+   "id": "cd276fd9-c67e-5939-bdfb-e9993948847c",
+   "slug": "dunlop-enasave-ec300-175-65-r14",
+   "name": "Dunlop Enasave EC300+ 175/65 R14",
+   "part_number": "EC300-1756514",
+   "oem_numbers": [],
+   "brand_id": "7160526c-c975-539c-91af-d7b54f5dfd39",
+   "category_id": "84005396-3f2c-5c2d-bd71-994cb74f4378",
+   "grade": "oem",
+   "price": 8900,
+   "trade_price": 7700,
+   "compare_at_price": null,
+   "stock_qty": 28,
+   "low_stock_threshold": 5,
+   "images": [
+    "/parts/tyre.svg"
+   ],
+   "universal": false,
+   "warranty_months": 0,
+   "popularity": 63,
+   "description": "Dunlop Enasave EC300+ 175/65 R14 (EC300-1756514). OEM-equivalent quality from a recognised original-equipment supplier – the same standard as the factory part at a better price. Checked against your vehicle before dispatch – contact us with your chassis number if unsure.",
+   "specs": {
+    "Size": "175/65 R14",
+    "Load / speed": "82S",
+    "Sold as": "Single tyre"
+   },
+   "fitment": [
+    "cb5f6768-16ca-5e55-b192-d9494fddb8fa",
+    "645820b5-81bf-5ba6-b62e-755f3ffdf133",
+    "ab967db8-3f18-5025-ae12-3ad549082715",
+    "ea73606c-6b6f-5271-ac21-75f1fc07108b",
+    "5a561997-17c6-5291-8504-5691f40d6b8a",
+    "1eb3c45c-4490-5b32-b1dd-cfcc1243d427"
+   ],
+   "frequently_bought": [],
+   "is_active": true,
+   "created_at": "2026-12-15T09:00:00Z"
+  },
+  {
+   "id": "c7310fff-66e0-50ff-8dab-e3c29185acb9",
+   "slug": "sailun-atrezzo-elite-185-65-r15",
+   "name": "Sailun Atrezzo Elite 185/65 R15",
+   "part_number": "ATR-1856515",
+   "oem_numbers": [],
+   "brand_id": "03e16175-1c5a-5be7-96a9-b6767f891722",
+   "category_id": "84005396-3f2c-5c2d-bd71-994cb74f4378",
+   "grade": "budget",
+   "price": 6800,
+   "trade_price": 5800,
+   "compare_at_price": null,
+   "stock_qty": 50,
+   "low_stock_threshold": 5,
+   "images": [
+    "/parts/tyre.svg"
+   ],
+   "universal": false,
+   "warranty_months": 0,
+   "popularity": 59,
+   "description": "Sailun Atrezzo Elite 185/65 R15 (ATR-1856515). Budget-friendly aftermarket option, quality-checked by our team for everyday use. Checked against your vehicle before dispatch – contact us with your chassis number if unsure.",
+   "specs": {
+    "Size": "185/65 R15",
+    "Load / speed": "88H",
+    "Sold as": "Single tyre"
+   },
+   "fitment": [
+    "50ef0766-3359-54f7-8548-274aa38ddf84",
+    "9936ec9c-21a3-576e-bed4-79596e25f0ec",
+    "30432a5f-59dc-5e10-958a-d0a3c3a0d552",
+    "43570a30-9451-548a-a371-56d4701accb9",
+    "2227e89b-94bd-5cc6-a009-0ffebaaee061"
+   ],
+   "frequently_bought": [],
+   "is_active": true,
+   "created_at": "2026-12-17T09:00:00Z"
+  },
+  {
+   "id": "b403177a-cc39-51b2-838d-5781d3431489",
+   "slug": "magnetic-dashboard-phone-holder",
+   "name": "Magnetic Dashboard Phone Holder",
+   "part_number": "ACC-PH01",
+   "oem_numbers": [],
+   "brand_id": "56e9756a-b8b1-5b82-b5d2-05fdb32cc511",
+   "category_id": "e079c345-9c4d-543e-9115-8cde602e77d7",
+   "grade": "budget",
+   "price": 1200,
+   "trade_price": 900,
+   "compare_at_price": 1500,
+   "stock_qty": 75,
+   "low_stock_threshold": 5,
+   "images": [
+    "/parts/phone-holder.svg"
+   ],
+   "universal": true,
+   "warranty_months": 0,
+   "popularity": 48,
+   "description": "Magnetic Dashboard Phone Holder (ACC-PH01). Budget-friendly aftermarket option, quality-checked by our team for everyday use. Checked against your vehicle before dispatch – contact us with your chassis number if unsure.",
+   "specs": {
+    "Mount": "Dashboard / vent",
+    "Compatibility": "Phones up to 7\""
+   },
+   "fitment": [],
+   "frequently_bought": [],
+   "is_active": true,
+   "created_at": "2026-12-13T09:00:00Z"
+  }
+ ]
+}
