@@ -45,20 +45,20 @@ A yellow banner at the top of every page shows when demo mode is on.
    supabase functions deploy notify-admin mpesa-stk-push mpesa-callback
    supabase secrets set RESEND_API_KEY=... ADMIN_EMAIL=... RESEND_FROM="Clean Spares <orders@yourdomain>"
    ```
-8. **Deploy the site.** See *Deploying to Cloudflare Workers* below. It also runs on Vercel or any Node host with `npm run build && npm start`.
+8. **Deploy the site.** See *Deploying to Cloudflare Workers* below. It also runs on Vercel or any Node host with `npm run build:next && npm start`.
 
 ## Deploying to Cloudflare Workers
 
 The repo is set up for Cloudflare Workers through the OpenNext adapter (`wrangler.jsonc`, `open-next.config.ts`). The Worker is named `spareparts`.
 
-In **Cloudflare → Workers & Pages → spareparts → Settings → Build**, set:
+Cloudflare's default settings work as they are:
 
 | Setting | Value |
 |---|---|
-| Build command | `npx opennextjs-cloudflare build` |
-| Deploy command | `npx opennextjs-cloudflare deploy` |
+| Build command | `npm run build` (runs the OpenNext build, which calls `npm run build:next`) |
+| Deploy command | `npx wrangler deploy` |
 
-Leave the package.json `build` script as `next build`: the OpenNext build calls it internally.
+The Worker is about 2.5 MB gzipped, which fits the free plan's 3 MB limit.
 
 Environment variables:
 - **Build variables** (Settings → Build → Variables): every `NEXT_PUBLIC_*` value, because Next.js bakes these into the build.
