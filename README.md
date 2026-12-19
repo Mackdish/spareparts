@@ -45,7 +45,30 @@ A yellow banner at the top of every page shows when demo mode is on.
    supabase functions deploy notify-admin mpesa-stk-push mpesa-callback
    supabase secrets set RESEND_API_KEY=... ADMIN_EMAIL=... RESEND_FROM="Clean Spares <orders@yourdomain>"
    ```
-8. **Deploy the site** to Vercel (or any Node host) with the same environment variables.
+8. **Deploy the site.** See *Deploying to Cloudflare Workers* below. It also runs on Vercel or any Node host with `npm run build && npm start`.
+
+## Deploying to Cloudflare Workers
+
+The repo is set up for Cloudflare Workers through the OpenNext adapter (`wrangler.jsonc`, `open-next.config.ts`). The Worker is named `spareparts`.
+
+In **Cloudflare → Workers & Pages → spareparts → Settings → Build**, set:
+
+| Setting | Value |
+|---|---|
+| Build command | `npx opennextjs-cloudflare build` |
+| Deploy command | `npx opennextjs-cloudflare deploy` |
+
+Leave the package.json `build` script as `next build`: the OpenNext build calls it internally.
+
+Environment variables:
+- **Build variables** (Settings → Build → Variables): every `NEXT_PUBLIC_*` value, because Next.js bakes these into the build.
+- **Runtime variables and secrets** (Settings → Variables and Secrets): the same `NEXT_PUBLIC_*` values plus `SUPABASE_SERVICE_ROLE_KEY` (as a secret) and `MPESA_ENABLED`.
+
+To test locally in the Workers runtime, run `npm run preview`. To deploy from your machine, run `npm run deploy` (needs `wrangler login`).
+
+If you rename the Worker, change **both** `name` and the `WORKER_SELF_REFERENCE` service in `wrangler.jsonc`.
+
+Demo mode keeps orders in memory. On Workers that memory isn't shared between requests handled by different instances, so connect Supabase before taking real orders.
 
 ## M-Pesa (next step)
 

@@ -1,15 +1,11 @@
-import { readFile } from "node:fs/promises";
-import path from "node:path";
+import { PART_SVGS } from "./part-svgs";
 
 export const OG_SIZE = { width: 1200, height: 630 };
 
 export async function svgDataUri(publicPath: string) {
-  try {
-    const buf = await readFile(path.join(process.cwd(), "public", publicPath.replace(/^\//, "")));
-    return `data:image/svg+xml;base64,${buf.toString("base64")}`;
-  } catch {
-    return null;
-  }
+  const key = publicPath.match(/\/parts\/([\w-]+)\.svg$/)?.[1];
+  const svg = key ? PART_SVGS[key] : undefined;
+  return svg ? `data:image/svg+xml;base64,${btoa(svg)}` : null;
 }
 
 export function OgFrame({ children }: { children: React.ReactNode }) {

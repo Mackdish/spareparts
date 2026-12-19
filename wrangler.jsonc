@@ -1,0 +1,20 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  // The Worker name must match the project name in Cloudflare ("spareparts").
+  "name": "spareparts",
+  "main": ".open-next/worker.js",
+  "compatibility_date": "2026-12-16",
+  "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+  "assets": {
+    "directory": ".open-next/assets",
+    "binding": "ASSETS"
+  },
+  "services": [
+    {
+      // Self-reference binding used by OpenNext – must equal "name" above.
+      "binding": "WORKER_SELF_REFERENCE",
+      "service": "spareparts"
+    }
+  ],
+  "observability": { "enabled": true }
+}
