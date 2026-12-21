@@ -24,8 +24,8 @@ A yellow banner at the top of every page shows when demo mode is on.
 ## Going live with Supabase
 
 1. **Create a Supabase project** (region: `eu-west` or the closest one to Kenya).
-2. **Run the schema.** Either use the CLI (`supabase link --project-ref <ref>` then `supabase db push`), or paste `supabase/migrations/20261219000001_init.sql` into the SQL editor.
-3. **Load the sample data (optional).** Paste `supabase/seed.sql` into the SQL editor. If you edit `data/seed.json`, regenerate it with `npm run seed:sql`.
+2. **Set up the database.** The quickest way is to paste `supabase/setup-all.sql` into **SQL Editor → Run**. It contains the schema, security rules, storage buckets and sample data. With the CLI instead: `supabase link --project-ref <ref>`, `supabase db push`, then run `supabase/seed.sql`.
+3. **Sample data.** If you edit `data/seed.json`, regenerate the seed with `npm run seed:sql`.
 4. **Set environment variables.** Copy `.env.example` to `.env.local` and fill in:
    - `NEXT_PUBLIC_SUPABASE_URL`
    - `NEXT_PUBLIC_SUPABASE_ANON_KEY`

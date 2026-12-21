@@ -3,7 +3,7 @@ import { demo } from "@/lib/demo-store";
 import { DEMO_MODE } from "@/lib/env";
 import { normalizeKenyanPhone } from "@/lib/format";
 import { notifyAdmin } from "@/lib/orders";
-import { supabaseService } from "@/lib/supabase/server";
+import { supabaseServer } from "@/lib/supabase/server";
 import { getViewer } from "@/lib/viewer";
 
 export type FormState = { ok?: boolean; error?: string; ref?: string };
@@ -35,7 +35,9 @@ export async function partRequestAction(_: FormState, fd: FormData): Promise<For
     demo().requests.unshift({ id, make, model, year, chassis_number: chassis || null, description, photo_path: null, photo_url, name, phone, email: email || null, status: "new", quoted_price: null, admin_notes: null, created_at: new Date().toISOString() });
     ref = id.slice(-6).toUpperCase();
   } else {
-    const sb = supabaseService();
+    // Guest-insert RLS policies allow this with the visitor's own session – no service-role key needed.
+    const sb = await supabaseServer();
+    const id = crypto.randomUUID();
     let photo_path: string | null = null;
     if (file) {
       const ext = (file.name.split(".").pop() || "jpg").toLowerCase().replace(/[^a-z0-9]/g, "").slice(0, 5);
@@ -43,9 +45,9 @@ export async function partRequestAction(_: FormState, fd: FormData): Promise<For
       const up = await sb.storage.from("part-request-photos").upload(photo_path, file, { contentType: file.type });
       if (up.error) return { error: "Could not upload the photo. Please try again or send it on WhatsApp." };
     }
-    const { data, error } = await sb.from("part_requests").insert({ user_id: viewer.userId, make, model, year, chassis_number: chassis || null, description, photo_path, name, phone, email: email || null }).select("id").single();
+    const { error } = await sb.from("part_requests").insert({ id, user_id: viewer.userId, make, model, year, chassis_number: chassis || null, description, photo_path, name, phone, email: email || null });
     if (error) return { error: "Could not submit your request. Please try again." };
-    ref = String(data.id).slice(0, 6).toUpperCase();
+    ref = id.slice(0, 6).toUpperCase();
   }
   await notifyAdmin("part_request", `Part request: ${make} ${model} ${year ?? ""}`, [`Part: ${description}`, `Chassis: ${chassis || "–"}`, `From: ${name} (${phone})`, file ? "Photo attached" : "No photo"]);
   return { ok: true, ref };
@@ -67,7 +69,7 @@ export async function tradeApplicationAction(_: FormState, fd: FormData): Promis
   if (DEMO_MODE) {
     demo().tradeApps.unshift({ id: `demo-trade-${Date.now()}`, user_id: null, status: "pending", created_at: new Date().toISOString(), ...row });
   } else {
-    const { error } = await supabaseService().from("trade_applications").insert({ ...row, user_id: viewer.userId });
+    const { error } = await (await supabaseServer()).from("trade_applications").insert({ ...row, user_id: viewer.userId });
     if (error) return { error: "Could not submit your application. Please try again." };
   }
   await notifyAdmin("trade_application", `Trade application: ${business_name}`, [`Contact: ${contact_name} (${phone})`, `Location: ${location}`, `Type: ${row.business_type ?? "–"}`, `Volume: ${row.monthly_volume ?? "–"}`]);
