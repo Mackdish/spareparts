@@ -1,3 +1,5 @@
+export const dynamic = "force-dynamic";
+
 import type { MetadataRoute } from "next";
 import { getCatalog } from "@/lib/catalog";
 import { SITE } from "@/lib/config";
